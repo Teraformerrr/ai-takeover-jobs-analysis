@@ -1,0 +1,625 @@
+date,skill,trend,demand,after_chatgpt
+2021-01-01,Manual Data Entry,declining,8078,False
+2021-02-01,Manual Data Entry,declining,7676,False
+2021-03-01,Manual Data Entry,declining,7900,False
+2021-04-01,Manual Data Entry,declining,8040,False
+2021-05-01,Manual Data Entry,declining,7910,False
+2021-06-01,Manual Data Entry,declining,7730,False
+2021-07-01,Manual Data Entry,declining,7819,False
+2021-08-01,Manual Data Entry,declining,8342,False
+2021-09-01,Manual Data Entry,declining,8140,False
+2021-10-01,Manual Data Entry,declining,7996,False
+2021-11-01,Manual Data Entry,declining,7610,False
+2021-12-01,Manual Data Entry,declining,8393,False
+2022-01-01,Manual Data Entry,declining,8137,False
+2022-02-01,Manual Data Entry,declining,7853,False
+2022-03-01,Manual Data Entry,declining,8303,False
+2022-04-01,Manual Data Entry,declining,7806,False
+2022-05-01,Manual Data Entry,declining,8035,False
+2022-06-01,Manual Data Entry,declining,8108,False
+2022-07-01,Manual Data Entry,declining,7776,False
+2022-08-01,Manual Data Entry,declining,8382,False
+2022-09-01,Manual Data Entry,declining,8198,False
+2022-10-01,Manual Data Entry,declining,8046,False
+2022-11-01,Manual Data Entry,declining,7744,False
+2022-12-01,Manual Data Entry,declining,7286,True
+2023-01-01,Manual Data Entry,declining,7249,True
+2023-02-01,Manual Data Entry,declining,7426,True
+2023-03-01,Manual Data Entry,declining,6338,True
+2023-04-01,Manual Data Entry,declining,6295,True
+2023-05-01,Manual Data Entry,declining,6138,True
+2023-06-01,Manual Data Entry,declining,5086,True
+2023-07-01,Manual Data Entry,declining,5380,True
+2023-08-01,Manual Data Entry,declining,4478,True
+2023-09-01,Manual Data Entry,declining,5010,True
+2023-10-01,Manual Data Entry,declining,4298,True
+2023-11-01,Manual Data Entry,declining,3767,True
+2023-12-01,Manual Data Entry,declining,3687,True
+2024-01-01,Manual Data Entry,declining,3516,True
+2024-02-01,Manual Data Entry,declining,3537,True
+2024-03-01,Manual Data Entry,declining,3316,True
+2024-04-01,Manual Data Entry,declining,3039,True
+2024-05-01,Manual Data Entry,declining,2574,True
+2024-06-01,Manual Data Entry,declining,2443,True
+2024-07-01,Manual Data Entry,declining,2268,True
+2024-08-01,Manual Data Entry,declining,2356,True
+2024-09-01,Manual Data Entry,declining,2346,True
+2024-10-01,Manual Data Entry,declining,2023,True
+2024-11-01,Manual Data Entry,declining,1796,True
+2024-12-01,Manual Data Entry,declining,1833,True
+2021-01-01,Basic Copywriting,declining,7733,False
+2021-02-01,Basic Copywriting,declining,7681,False
+2021-03-01,Basic Copywriting,declining,7786,False
+2021-04-01,Basic Copywriting,declining,7333,False
+2021-05-01,Basic Copywriting,declining,7270,False
+2021-06-01,Basic Copywriting,declining,7784,False
+2021-07-01,Basic Copywriting,declining,7618,False
+2021-08-01,Basic Copywriting,declining,7358,False
+2021-09-01,Basic Copywriting,declining,7681,False
+2021-10-01,Basic Copywriting,declining,7736,False
+2021-11-01,Basic Copywriting,declining,7586,False
+2021-12-01,Basic Copywriting,declining,7640,False
+2022-01-01,Basic Copywriting,declining,7406,False
+2022-02-01,Basic Copywriting,declining,7529,False
+2022-03-01,Basic Copywriting,declining,7518,False
+2022-04-01,Basic Copywriting,declining,7761,False
+2022-05-01,Basic Copywriting,declining,7754,False
+2022-06-01,Basic Copywriting,declining,7749,False
+2022-07-01,Basic Copywriting,declining,7133,False
+2022-08-01,Basic Copywriting,declining,7687,False
+2022-09-01,Basic Copywriting,declining,7694,False
+2022-10-01,Basic Copywriting,declining,7633,False
+2022-11-01,Basic Copywriting,declining,7692,False
+2022-12-01,Basic Copywriting,declining,8012,True
+2023-01-01,Basic Copywriting,declining,7008,True
+2023-02-01,Basic Copywriting,declining,6629,True
+2023-03-01,Basic Copywriting,declining,5761,True
+2023-04-01,Basic Copywriting,declining,5721,True
+2023-05-01,Basic Copywriting,declining,5662,True
+2023-06-01,Basic Copywriting,declining,5464,True
+2023-07-01,Basic Copywriting,declining,4588,True
+2023-08-01,Basic Copywriting,declining,4240,True
+2023-09-01,Basic Copywriting,declining,4437,True
+2023-10-01,Basic Copywriting,declining,3637,True
+2023-11-01,Basic Copywriting,declining,3552,True
+2023-12-01,Basic Copywriting,declining,3233,True
+2024-01-01,Basic Copywriting,declining,3131,True
+2024-02-01,Basic Copywriting,declining,2952,True
+2024-03-01,Basic Copywriting,declining,2898,True
+2024-04-01,Basic Copywriting,declining,2732,True
+2024-05-01,Basic Copywriting,declining,2815,True
+2024-06-01,Basic Copywriting,declining,2467,True
+2024-07-01,Basic Copywriting,declining,2418,True
+2024-08-01,Basic Copywriting,declining,2003,True
+2024-09-01,Basic Copywriting,declining,1932,True
+2024-10-01,Basic Copywriting,declining,2000,True
+2024-11-01,Basic Copywriting,declining,1645,True
+2024-12-01,Basic Copywriting,declining,1694,True
+2021-01-01,Manual Translation,declining,5049,False
+2021-02-01,Manual Translation,declining,5051,False
+2021-03-01,Manual Translation,declining,4761,False
+2021-04-01,Manual Translation,declining,4911,False
+2021-05-01,Manual Translation,declining,5068,False
+2021-06-01,Manual Translation,declining,4824,False
+2021-07-01,Manual Translation,declining,5097,False
+2021-08-01,Manual Translation,declining,5122,False
+2021-09-01,Manual Translation,declining,5240,False
+2021-10-01,Manual Translation,declining,4854,False
+2021-11-01,Manual Translation,declining,5162,False
+2021-12-01,Manual Translation,declining,5010,False
+2022-01-01,Manual Translation,declining,4936,False
+2022-02-01,Manual Translation,declining,4811,False
+2022-03-01,Manual Translation,declining,5117,False
+2022-04-01,Manual Translation,declining,4867,False
+2022-05-01,Manual Translation,declining,4935,False
+2022-06-01,Manual Translation,declining,4781,False
+2022-07-01,Manual Translation,declining,5150,False
+2022-08-01,Manual Translation,declining,5133,False
+2022-09-01,Manual Translation,declining,5116,False
+2022-10-01,Manual Translation,declining,4899,False
+2022-11-01,Manual Translation,declining,4836,False
+2022-12-01,Manual Translation,declining,5137,True
+2023-01-01,Manual Translation,declining,4696,True
+2023-02-01,Manual Translation,declining,4133,True
+2023-03-01,Manual Translation,declining,4307,True
+2023-04-01,Manual Translation,declining,4287,True
+2023-05-01,Manual Translation,declining,3850,True
+2023-06-01,Manual Translation,declining,3614,True
+2023-07-01,Manual Translation,declining,3534,True
+2023-08-01,Manual Translation,declining,2866,True
+2023-09-01,Manual Translation,declining,2902,True
+2023-10-01,Manual Translation,declining,2951,True
+2023-11-01,Manual Translation,declining,2362,True
+2023-12-01,Manual Translation,declining,2474,True
+2024-01-01,Manual Translation,declining,2275,True
+2024-02-01,Manual Translation,declining,2138,True
+2024-03-01,Manual Translation,declining,2054,True
+2024-04-01,Manual Translation,declining,2017,True
+2024-05-01,Manual Translation,declining,1845,True
+2024-06-01,Manual Translation,declining,1495,True
+2024-07-01,Manual Translation,declining,1651,True
+2024-08-01,Manual Translation,declining,1370,True
+2024-09-01,Manual Translation,declining,1329,True
+2024-10-01,Manual Translation,declining,1271,True
+2024-11-01,Manual Translation,declining,1200,True
+2024-12-01,Manual Translation,declining,1117,True
+2021-01-01,Basic SEO Writing,declining,6262,False
+2021-02-01,Basic SEO Writing,declining,6123,False
+2021-03-01,Basic SEO Writing,declining,6078,False
+2021-04-01,Basic SEO Writing,declining,5729,False
+2021-05-01,Basic SEO Writing,declining,6242,False
+2021-06-01,Basic SEO Writing,declining,6245,False
+2021-07-01,Basic SEO Writing,declining,6168,False
+2021-08-01,Basic SEO Writing,declining,5704,False
+2021-09-01,Basic SEO Writing,declining,5734,False
+2021-10-01,Basic SEO Writing,declining,5835,False
+2021-11-01,Basic SEO Writing,declining,5778,False
+2021-12-01,Basic SEO Writing,declining,5939,False
+2022-01-01,Basic SEO Writing,declining,6253,False
+2022-02-01,Basic SEO Writing,declining,5983,False
+2022-03-01,Basic SEO Writing,declining,5708,False
+2022-04-01,Basic SEO Writing,declining,5869,False
+2022-05-01,Basic SEO Writing,declining,5726,False
+2022-06-01,Basic SEO Writing,declining,5721,False
+2022-07-01,Basic SEO Writing,declining,5865,False
+2022-08-01,Basic SEO Writing,declining,5865,False
+2022-09-01,Basic SEO Writing,declining,6172,False
+2022-10-01,Basic SEO Writing,declining,6284,False
+2022-11-01,Basic SEO Writing,declining,5922,False
+2022-12-01,Basic SEO Writing,declining,5914,True
+2023-01-01,Basic SEO Writing,declining,6028,True
+2023-02-01,Basic SEO Writing,declining,5055,True
+2023-03-01,Basic SEO Writing,declining,4641,True
+2023-04-01,Basic SEO Writing,declining,5015,True
+2023-05-01,Basic SEO Writing,declining,4004,True
+2023-06-01,Basic SEO Writing,declining,4238,True
+2023-07-01,Basic SEO Writing,declining,3939,True
+2023-08-01,Basic SEO Writing,declining,3544,True
+2023-09-01,Basic SEO Writing,declining,3310,True
+2023-10-01,Basic SEO Writing,declining,3407,True
+2023-11-01,Basic SEO Writing,declining,2786,True
+2023-12-01,Basic SEO Writing,declining,2705,True
+2024-01-01,Basic SEO Writing,declining,2808,True
+2024-02-01,Basic SEO Writing,declining,2547,True
+2024-03-01,Basic SEO Writing,declining,2195,True
+2024-04-01,Basic SEO Writing,declining,2399,True
+2024-05-01,Basic SEO Writing,declining,2051,True
+2024-06-01,Basic SEO Writing,declining,2099,True
+2024-07-01,Basic SEO Writing,declining,1958,True
+2024-08-01,Basic SEO Writing,declining,1783,True
+2024-09-01,Basic SEO Writing,declining,1634,True
+2024-10-01,Basic SEO Writing,declining,1685,True
+2024-11-01,Basic SEO Writing,declining,1343,True
+2024-12-01,Basic SEO Writing,declining,1420,True
+2021-01-01,Cold Calling,declining,4361,False
+2021-02-01,Cold Calling,declining,4427,False
+2021-03-01,Cold Calling,declining,4413,False
+2021-04-01,Cold Calling,declining,4701,False
+2021-05-01,Cold Calling,declining,4710,False
+2021-06-01,Cold Calling,declining,4357,False
+2021-07-01,Cold Calling,declining,4284,False
+2021-08-01,Cold Calling,declining,4599,False
+2021-09-01,Cold Calling,declining,4463,False
+2021-10-01,Cold Calling,declining,4314,False
+2021-11-01,Cold Calling,declining,4582,False
+2021-12-01,Cold Calling,declining,4520,False
+2022-01-01,Cold Calling,declining,4716,False
+2022-02-01,Cold Calling,declining,4377,False
+2022-03-01,Cold Calling,declining,4456,False
+2022-04-01,Cold Calling,declining,4519,False
+2022-05-01,Cold Calling,declining,4631,False
+2022-06-01,Cold Calling,declining,4521,False
+2022-07-01,Cold Calling,declining,4550,False
+2022-08-01,Cold Calling,declining,4376,False
+2022-09-01,Cold Calling,declining,4656,False
+2022-10-01,Cold Calling,declining,4467,False
+2022-11-01,Cold Calling,declining,4338,False
+2022-12-01,Cold Calling,declining,4647,True
+2023-01-01,Cold Calling,declining,3989,True
+2023-02-01,Cold Calling,declining,3656,True
+2023-03-01,Cold Calling,declining,4008,True
+2023-04-01,Cold Calling,declining,3485,True
+2023-05-01,Cold Calling,declining,3467,True
+2023-06-01,Cold Calling,declining,2974,True
+2023-07-01,Cold Calling,declining,3085,True
+2023-08-01,Cold Calling,declining,2530,True
+2023-09-01,Cold Calling,declining,2504,True
+2023-10-01,Cold Calling,declining,2655,True
+2023-11-01,Cold Calling,declining,2412,True
+2023-12-01,Cold Calling,declining,2140,True
+2024-01-01,Cold Calling,declining,1948,True
+2024-02-01,Cold Calling,declining,2033,True
+2024-03-01,Cold Calling,declining,1794,True
+2024-04-01,Cold Calling,declining,1758,True
+2024-05-01,Cold Calling,declining,1651,True
+2024-06-01,Cold Calling,declining,1335,True
+2024-07-01,Cold Calling,declining,1284,True
+2024-08-01,Cold Calling,declining,1347,True
+2024-09-01,Cold Calling,declining,1144,True
+2024-10-01,Cold Calling,declining,1097,True
+2024-11-01,Cold Calling,declining,1181,True
+2024-12-01,Cold Calling,declining,1031,True
+2021-01-01,Prompt Engineering,surging,102,False
+2021-02-01,Prompt Engineering,surging,100,False
+2021-03-01,Prompt Engineering,surging,100,False
+2021-04-01,Prompt Engineering,surging,95,False
+2021-05-01,Prompt Engineering,surging,98,False
+2021-06-01,Prompt Engineering,surging,97,False
+2021-07-01,Prompt Engineering,surging,98,False
+2021-08-01,Prompt Engineering,surging,102,False
+2021-09-01,Prompt Engineering,surging,98,False
+2021-10-01,Prompt Engineering,surging,99,False
+2021-11-01,Prompt Engineering,surging,98,False
+2021-12-01,Prompt Engineering,surging,95,False
+2022-01-01,Prompt Engineering,surging,99,False
+2022-02-01,Prompt Engineering,surging,96,False
+2022-03-01,Prompt Engineering,surging,96,False
+2022-04-01,Prompt Engineering,surging,95,False
+2022-05-01,Prompt Engineering,surging,98,False
+2022-06-01,Prompt Engineering,surging,102,False
+2022-07-01,Prompt Engineering,surging,97,False
+2022-08-01,Prompt Engineering,surging,98,False
+2022-09-01,Prompt Engineering,surging,101,False
+2022-10-01,Prompt Engineering,surging,96,False
+2022-11-01,Prompt Engineering,surging,103,False
+2022-12-01,Prompt Engineering,surging,100,True
+2023-01-01,Prompt Engineering,surging,110,True
+2023-02-01,Prompt Engineering,surging,126,True
+2023-03-01,Prompt Engineering,surging,131,True
+2023-04-01,Prompt Engineering,surging,160,True
+2023-05-01,Prompt Engineering,surging,171,True
+2023-06-01,Prompt Engineering,surging,213,True
+2023-07-01,Prompt Engineering,surging,206,True
+2023-08-01,Prompt Engineering,surging,247,True
+2023-09-01,Prompt Engineering,surging,282,True
+2023-10-01,Prompt Engineering,surging,281,True
+2023-11-01,Prompt Engineering,surging,338,True
+2023-12-01,Prompt Engineering,surging,407,True
+2024-01-01,Prompt Engineering,surging,464,True
+2024-02-01,Prompt Engineering,surging,470,True
+2024-03-01,Prompt Engineering,surging,580,True
+2024-04-01,Prompt Engineering,surging,670,True
+2024-05-01,Prompt Engineering,surging,735,True
+2024-06-01,Prompt Engineering,surging,710,True
+2024-07-01,Prompt Engineering,surging,902,True
+2024-08-01,Prompt Engineering,surging,929,True
+2024-09-01,Prompt Engineering,surging,1185,True
+2024-10-01,Prompt Engineering,surging,1206,True
+2024-11-01,Prompt Engineering,surging,1252,True
+2024-12-01,Prompt Engineering,surging,1586,True
+2021-01-01,LLM Fine-tuning,surging,78,False
+2021-02-01,LLM Fine-tuning,surging,83,False
+2021-03-01,LLM Fine-tuning,surging,83,False
+2021-04-01,LLM Fine-tuning,surging,81,False
+2021-05-01,LLM Fine-tuning,surging,77,False
+2021-06-01,LLM Fine-tuning,surging,81,False
+2021-07-01,LLM Fine-tuning,surging,76,False
+2021-08-01,LLM Fine-tuning,surging,76,False
+2021-09-01,LLM Fine-tuning,surging,82,False
+2021-10-01,LLM Fine-tuning,surging,77,False
+2021-11-01,LLM Fine-tuning,surging,79,False
+2021-12-01,LLM Fine-tuning,surging,83,False
+2022-01-01,LLM Fine-tuning,surging,78,False
+2022-02-01,LLM Fine-tuning,surging,78,False
+2022-03-01,LLM Fine-tuning,surging,83,False
+2022-04-01,LLM Fine-tuning,surging,76,False
+2022-05-01,LLM Fine-tuning,surging,82,False
+2022-06-01,LLM Fine-tuning,surging,83,False
+2022-07-01,LLM Fine-tuning,surging,83,False
+2022-08-01,LLM Fine-tuning,surging,81,False
+2022-09-01,LLM Fine-tuning,surging,78,False
+2022-10-01,LLM Fine-tuning,surging,78,False
+2022-11-01,LLM Fine-tuning,surging,82,False
+2022-12-01,LLM Fine-tuning,surging,86,True
+2023-01-01,LLM Fine-tuning,surging,90,True
+2023-02-01,LLM Fine-tuning,surging,95,True
+2023-03-01,LLM Fine-tuning,surging,103,True
+2023-04-01,LLM Fine-tuning,surging,115,True
+2023-05-01,LLM Fine-tuning,surging,147,True
+2023-06-01,LLM Fine-tuning,surging,155,True
+2023-07-01,LLM Fine-tuning,surging,191,True
+2023-08-01,LLM Fine-tuning,surging,207,True
+2023-09-01,LLM Fine-tuning,surging,208,True
+2023-10-01,LLM Fine-tuning,surging,254,True
+2023-11-01,LLM Fine-tuning,surging,274,True
+2023-12-01,LLM Fine-tuning,surging,316,True
+2024-01-01,LLM Fine-tuning,surging,365,True
+2024-02-01,LLM Fine-tuning,surging,414,True
+2024-03-01,LLM Fine-tuning,surging,467,True
+2024-04-01,LLM Fine-tuning,surging,466,True
+2024-05-01,LLM Fine-tuning,surging,497,True
+2024-06-01,LLM Fine-tuning,surging,644,True
+2024-07-01,LLM Fine-tuning,surging,634,True
+2024-08-01,LLM Fine-tuning,surging,743,True
+2024-09-01,LLM Fine-tuning,surging,778,True
+2024-10-01,LLM Fine-tuning,surging,1003,True
+2024-11-01,LLM Fine-tuning,surging,1012,True
+2024-12-01,LLM Fine-tuning,surging,1252,True
+2021-01-01,AI Tool Integration,surging,209,False
+2021-02-01,AI Tool Integration,surging,191,False
+2021-03-01,AI Tool Integration,surging,191,False
+2021-04-01,AI Tool Integration,surging,196,False
+2021-05-01,AI Tool Integration,surging,207,False
+2021-06-01,AI Tool Integration,surging,194,False
+2021-07-01,AI Tool Integration,surging,197,False
+2021-08-01,AI Tool Integration,surging,191,False
+2021-09-01,AI Tool Integration,surging,205,False
+2021-10-01,AI Tool Integration,surging,198,False
+2021-11-01,AI Tool Integration,surging,205,False
+2021-12-01,AI Tool Integration,surging,208,False
+2022-01-01,AI Tool Integration,surging,194,False
+2022-02-01,AI Tool Integration,surging,206,False
+2022-03-01,AI Tool Integration,surging,191,False
+2022-04-01,AI Tool Integration,surging,207,False
+2022-05-01,AI Tool Integration,surging,203,False
+2022-06-01,AI Tool Integration,surging,207,False
+2022-07-01,AI Tool Integration,surging,190,False
+2022-08-01,AI Tool Integration,surging,193,False
+2022-09-01,AI Tool Integration,surging,197,False
+2022-10-01,AI Tool Integration,surging,197,False
+2022-11-01,AI Tool Integration,surging,194,False
+2022-12-01,AI Tool Integration,surging,195,True
+2023-01-01,AI Tool Integration,surging,207,True
+2023-02-01,AI Tool Integration,surging,246,True
+2023-03-01,AI Tool Integration,surging,297,True
+2023-04-01,AI Tool Integration,surging,313,True
+2023-05-01,AI Tool Integration,surging,318,True
+2023-06-01,AI Tool Integration,surging,388,True
+2023-07-01,AI Tool Integration,surging,400,True
+2023-08-01,AI Tool Integration,surging,541,True
+2023-09-01,AI Tool Integration,surging,513,True
+2023-10-01,AI Tool Integration,surging,646,True
+2023-11-01,AI Tool Integration,surging,761,True
+2023-12-01,AI Tool Integration,surging,830,True
+2024-01-01,AI Tool Integration,surging,907,True
+2024-02-01,AI Tool Integration,surging,1043,True
+2024-03-01,AI Tool Integration,surging,1200,True
+2024-04-01,AI Tool Integration,surging,1255,True
+2024-05-01,AI Tool Integration,surging,1389,True
+2024-06-01,AI Tool Integration,surging,1577,True
+2024-07-01,AI Tool Integration,surging,1733,True
+2024-08-01,AI Tool Integration,surging,1981,True
+2024-09-01,AI Tool Integration,surging,2139,True
+2024-10-01,AI Tool Integration,surging,2283,True
+2024-11-01,AI Tool Integration,surging,2504,True
+2024-12-01,AI Tool Integration,surging,2773,True
+2021-01-01,MLOps,surging,488,False
+2021-02-01,MLOps,surging,477,False
+2021-03-01,MLOps,surging,503,False
+2021-04-01,MLOps,surging,489,False
+2021-05-01,MLOps,surging,516,False
+2021-06-01,MLOps,surging,478,False
+2021-07-01,MLOps,surging,486,False
+2021-08-01,MLOps,surging,511,False
+2021-09-01,MLOps,surging,504,False
+2021-10-01,MLOps,surging,478,False
+2021-11-01,MLOps,surging,518,False
+2021-12-01,MLOps,surging,518,False
+2022-01-01,MLOps,surging,491,False
+2022-02-01,MLOps,surging,492,False
+2022-03-01,MLOps,surging,524,False
+2022-04-01,MLOps,surging,506,False
+2022-05-01,MLOps,surging,501,False
+2022-06-01,MLOps,surging,516,False
+2022-07-01,MLOps,surging,489,False
+2022-08-01,MLOps,surging,496,False
+2022-09-01,MLOps,surging,488,False
+2022-10-01,MLOps,surging,514,False
+2022-11-01,MLOps,surging,503,False
+2022-12-01,MLOps,surging,515,True
+2023-01-01,MLOps,surging,532,True
+2023-02-01,MLOps,surging,592,True
+2023-03-01,MLOps,surging,700,True
+2023-04-01,MLOps,surging,824,True
+2023-05-01,MLOps,surging,885,True
+2023-06-01,MLOps,surging,894,True
+2023-07-01,MLOps,surging,1186,True
+2023-08-01,MLOps,surging,1130,True
+2023-09-01,MLOps,surging,1512,True
+2023-10-01,MLOps,surging,1405,True
+2023-11-01,MLOps,surging,1806,True
+2023-12-01,MLOps,surging,1785,True
+2024-01-01,MLOps,surging,2360,True
+2024-02-01,MLOps,surging,2426,True
+2024-03-01,MLOps,surging,2538,True
+2024-04-01,MLOps,surging,2967,True
+2024-05-01,MLOps,surging,3202,True
+2024-06-01,MLOps,surging,3591,True
+2024-07-01,MLOps,surging,4692,True
+2024-08-01,MLOps,surging,4770,True
+2024-09-01,MLOps,surging,5713,True
+2024-10-01,MLOps,surging,6219,True
+2024-11-01,MLOps,surging,7015,True
+2024-12-01,MLOps,surging,7030,True
+2021-01-01,AI Ethics & Safety,surging,146,False
+2021-02-01,AI Ethics & Safety,surging,154,False
+2021-03-01,AI Ethics & Safety,surging,157,False
+2021-04-01,AI Ethics & Safety,surging,146,False
+2021-05-01,AI Ethics & Safety,surging,146,False
+2021-06-01,AI Ethics & Safety,surging,149,False
+2021-07-01,AI Ethics & Safety,surging,157,False
+2021-08-01,AI Ethics & Safety,surging,146,False
+2021-09-01,AI Ethics & Safety,surging,148,False
+2021-10-01,AI Ethics & Safety,surging,155,False
+2021-11-01,AI Ethics & Safety,surging,142,False
+2021-12-01,AI Ethics & Safety,surging,143,False
+2022-01-01,AI Ethics & Safety,surging,151,False
+2022-02-01,AI Ethics & Safety,surging,156,False
+2022-03-01,AI Ethics & Safety,surging,146,False
+2022-04-01,AI Ethics & Safety,surging,149,False
+2022-05-01,AI Ethics & Safety,surging,149,False
+2022-06-01,AI Ethics & Safety,surging,149,False
+2022-07-01,AI Ethics & Safety,surging,151,False
+2022-08-01,AI Ethics & Safety,surging,149,False
+2022-09-01,AI Ethics & Safety,surging,149,False
+2022-10-01,AI Ethics & Safety,surging,149,False
+2022-11-01,AI Ethics & Safety,surging,151,False
+2022-12-01,AI Ethics & Safety,surging,151,True
+2023-01-01,AI Ethics & Safety,surging,179,True
+2023-02-01,AI Ethics & Safety,surging,171,True
+2023-03-01,AI Ethics & Safety,surging,224,True
+2023-04-01,AI Ethics & Safety,surging,252,True
+2023-05-01,AI Ethics & Safety,surging,252,True
+2023-06-01,AI Ethics & Safety,surging,293,True
+2023-07-01,AI Ethics & Safety,surging,327,True
+2023-08-01,AI Ethics & Safety,surging,350,True
+2023-09-01,AI Ethics & Safety,surging,407,True
+2023-10-01,AI Ethics & Safety,surging,423,True
+2023-11-01,AI Ethics & Safety,surging,498,True
+2023-12-01,AI Ethics & Safety,surging,621,True
+2024-01-01,AI Ethics & Safety,surging,626,True
+2024-02-01,AI Ethics & Safety,surging,779,True
+2024-03-01,AI Ethics & Safety,surging,826,True
+2024-04-01,AI Ethics & Safety,surging,989,True
+2024-05-01,AI Ethics & Safety,surging,1045,True
+2024-06-01,AI Ethics & Safety,surging,1044,True
+2024-07-01,AI Ethics & Safety,surging,1337,True
+2024-08-01,AI Ethics & Safety,surging,1315,True
+2024-09-01,AI Ethics & Safety,surging,1604,True
+2024-10-01,AI Ethics & Safety,surging,1970,True
+2024-11-01,AI Ethics & Safety,surging,1896,True
+2024-12-01,AI Ethics & Safety,surging,2226,True
+2021-01-01,Python,stable,15344,False
+2021-02-01,Python,stable,15573,False
+2021-03-01,Python,stable,15256,False
+2021-04-01,Python,stable,14637,False
+2021-05-01,Python,stable,15261,False
+2021-06-01,Python,stable,14695,False
+2021-07-01,Python,stable,15327,False
+2021-08-01,Python,stable,15681,False
+2021-09-01,Python,stable,15332,False
+2021-10-01,Python,stable,15544,False
+2021-11-01,Python,stable,14253,False
+2021-12-01,Python,stable,15326,False
+2022-01-01,Python,stable,15494,False
+2022-02-01,Python,stable,14310,False
+2022-03-01,Python,stable,15557,False
+2022-04-01,Python,stable,14635,False
+2022-05-01,Python,stable,15247,False
+2022-06-01,Python,stable,15450,False
+2022-07-01,Python,stable,15243,False
+2022-08-01,Python,stable,14388,False
+2022-09-01,Python,stable,15144,False
+2022-10-01,Python,stable,15074,False
+2022-11-01,Python,stable,15600,False
+2022-12-01,Python,stable,14856,True
+2023-01-01,Python,stable,14731,True
+2023-02-01,Python,stable,15374,True
+2023-03-01,Python,stable,14869,True
+2023-04-01,Python,stable,15219,True
+2023-05-01,Python,stable,15219,True
+2023-06-01,Python,stable,15582,True
+2023-07-01,Python,stable,15148,True
+2023-08-01,Python,stable,15003,True
+2023-09-01,Python,stable,14458,True
+2023-10-01,Python,stable,14423,True
+2023-11-01,Python,stable,14481,True
+2023-12-01,Python,stable,14507,True
+2024-01-01,Python,stable,15206,True
+2024-02-01,Python,stable,15361,True
+2024-03-01,Python,stable,15044,True
+2024-04-01,Python,stable,15493,True
+2024-05-01,Python,stable,15736,True
+2024-06-01,Python,stable,15480,True
+2024-07-01,Python,stable,15292,True
+2024-08-01,Python,stable,15048,True
+2024-09-01,Python,stable,14923,True
+2024-10-01,Python,stable,14376,True
+2024-11-01,Python,stable,14849,True
+2024-12-01,Python,stable,15615,True
+2021-01-01,SQL,stable,12369,False
+2021-02-01,SQL,stable,11659,False
+2021-03-01,SQL,stable,11959,False
+2021-04-01,SQL,stable,12380,False
+2021-05-01,SQL,stable,11480,False
+2021-06-01,SQL,stable,11864,False
+2021-07-01,SQL,stable,12422,False
+2021-08-01,SQL,stable,11884,False
+2021-09-01,SQL,stable,11493,False
+2021-10-01,SQL,stable,12051,False
+2021-11-01,SQL,stable,12434,False
+2021-12-01,SQL,stable,12108,False
+2022-01-01,SQL,stable,11671,False
+2022-02-01,SQL,stable,11861,False
+2022-03-01,SQL,stable,11940,False
+2022-04-01,SQL,stable,12095,False
+2022-05-01,SQL,stable,12311,False
+2022-06-01,SQL,stable,11518,False
+2022-07-01,SQL,stable,12467,False
+2022-08-01,SQL,stable,11414,False
+2022-09-01,SQL,stable,11844,False
+2022-10-01,SQL,stable,11432,False
+2022-11-01,SQL,stable,11871,False
+2022-12-01,SQL,stable,12030,True
+2023-01-01,SQL,stable,12014,True
+2023-02-01,SQL,stable,11598,True
+2023-03-01,SQL,stable,12174,True
+2023-04-01,SQL,stable,11453,True
+2023-05-01,SQL,stable,12314,True
+2023-06-01,SQL,stable,12535,True
+2023-07-01,SQL,stable,11807,True
+2023-08-01,SQL,stable,12020,True
+2023-09-01,SQL,stable,11854,True
+2023-10-01,SQL,stable,11408,True
+2023-11-01,SQL,stable,11863,True
+2023-12-01,SQL,stable,12350,True
+2024-01-01,SQL,stable,12115,True
+2024-02-01,SQL,stable,11521,True
+2024-03-01,SQL,stable,12416,True
+2024-04-01,SQL,stable,12037,True
+2024-05-01,SQL,stable,12410,True
+2024-06-01,SQL,stable,12096,True
+2024-07-01,SQL,stable,12071,True
+2024-08-01,SQL,stable,11526,True
+2024-09-01,SQL,stable,11600,True
+2024-10-01,SQL,stable,12566,True
+2024-11-01,SQL,stable,11674,True
+2024-12-01,SQL,stable,12572,True
+2021-01-01,Project Management,stable,10031,False
+2021-02-01,Project Management,stable,9635,False
+2021-03-01,Project Management,stable,9599,False
+2021-04-01,Project Management,stable,9708,False
+2021-05-01,Project Management,stable,10425,False
+2021-06-01,Project Management,stable,9914,False
+2021-07-01,Project Management,stable,9895,False
+2021-08-01,Project Management,stable,9813,False
+2021-09-01,Project Management,stable,9647,False
+2021-10-01,Project Management,stable,9987,False
+2021-11-01,Project Management,stable,9630,False
+2021-12-01,Project Management,stable,10335,False
+2022-01-01,Project Management,stable,9870,False
+2022-02-01,Project Management,stable,9874,False
+2022-03-01,Project Management,stable,9974,False
+2022-04-01,Project Management,stable,9944,False
+2022-05-01,Project Management,stable,10494,False
+2022-06-01,Project Management,stable,10045,False
+2022-07-01,Project Management,stable,9588,False
+2022-08-01,Project Management,stable,10106,False
+2022-09-01,Project Management,stable,9651,False
+2022-10-01,Project Management,stable,9530,False
+2022-11-01,Project Management,stable,10470,False
+2022-12-01,Project Management,stable,10273,True
+2023-01-01,Project Management,stable,10480,True
+2023-02-01,Project Management,stable,9977,True
+2023-03-01,Project Management,stable,10032,True
+2023-04-01,Project Management,stable,9668,True
+2023-05-01,Project Management,stable,9746,True
+2023-06-01,Project Management,stable,10338,True
+2023-07-01,Project Management,stable,9856,True
+2023-08-01,Project Management,stable,10326,True
+2023-09-01,Project Management,stable,10209,True
+2023-10-01,Project Management,stable,9677,True
+2023-11-01,Project Management,stable,10007,True
+2023-12-01,Project Management,stable,10177,True
+2024-01-01,Project Management,stable,9735,True
+2024-02-01,Project Management,stable,10330,True
+2024-03-01,Project Management,stable,10044,True
+2024-04-01,Project Management,stable,9665,True
+2024-05-01,Project Management,stable,10082,True
+2024-06-01,Project Management,stable,10499,True
+2024-07-01,Project Management,stable,9650,True
+2024-08-01,Project Management,stable,10316,True
+2024-09-01,Project Management,stable,9707,True
+2024-10-01,Project Management,stable,10282,True
+2024-11-01,Project Management,stable,10234,True
+2024-12-01,Project Management,stable,9800,True

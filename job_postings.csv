@@ -1,0 +1,1201 @@
+date,job_title,sector,job_type,ai_risk_score,postings,after_chatgpt
+2021-01-01,Content Writer,Media & Marketing,At-Risk,85,4860,False
+2021-02-01,Content Writer,Media & Marketing,At-Risk,85,7772,False
+2021-03-01,Content Writer,Media & Marketing,At-Risk,85,7092,False
+2021-04-01,Content Writer,Media & Marketing,At-Risk,85,4466,False
+2021-05-01,Content Writer,Media & Marketing,At-Risk,85,8426,False
+2021-06-01,Content Writer,Media & Marketing,At-Risk,85,7444,False
+2021-07-01,Content Writer,Media & Marketing,At-Risk,85,7171,False
+2021-08-01,Content Writer,Media & Marketing,At-Risk,85,6919,False
+2021-09-01,Content Writer,Media & Marketing,At-Risk,85,4130,False
+2021-10-01,Content Writer,Media & Marketing,At-Risk,85,5685,False
+2021-11-01,Content Writer,Media & Marketing,At-Risk,85,4769,False
+2021-12-01,Content Writer,Media & Marketing,At-Risk,85,6391,False
+2022-01-01,Content Writer,Media & Marketing,At-Risk,85,6433,False
+2022-02-01,Content Writer,Media & Marketing,At-Risk,85,5184,False
+2022-03-01,Content Writer,Media & Marketing,At-Risk,85,8555,False
+2022-04-01,Content Writer,Media & Marketing,At-Risk,85,7385,False
+2022-05-01,Content Writer,Media & Marketing,At-Risk,85,8117,False
+2022-06-01,Content Writer,Media & Marketing,At-Risk,85,8843,False
+2022-07-01,Content Writer,Media & Marketing,At-Risk,85,6904,False
+2022-08-01,Content Writer,Media & Marketing,At-Risk,85,4474,False
+2022-09-01,Content Writer,Media & Marketing,At-Risk,85,5082,False
+2022-10-01,Content Writer,Media & Marketing,At-Risk,85,6558,False
+2022-11-01,Content Writer,Media & Marketing,At-Risk,85,6047,False
+2022-12-01,Content Writer,Media & Marketing,At-Risk,85,6566,True
+2023-01-01,Content Writer,Media & Marketing,At-Risk,85,3730,True
+2023-02-01,Content Writer,Media & Marketing,At-Risk,85,6195,True
+2023-03-01,Content Writer,Media & Marketing,At-Risk,85,4895,True
+2023-04-01,Content Writer,Media & Marketing,At-Risk,85,6834,True
+2023-05-01,Content Writer,Media & Marketing,At-Risk,85,3726,True
+2023-06-01,Content Writer,Media & Marketing,At-Risk,85,5834,True
+2023-07-01,Content Writer,Media & Marketing,At-Risk,85,5199,True
+2023-08-01,Content Writer,Media & Marketing,At-Risk,85,4830,True
+2023-09-01,Content Writer,Media & Marketing,At-Risk,85,3865,True
+2023-10-01,Content Writer,Media & Marketing,At-Risk,85,4128,True
+2023-11-01,Content Writer,Media & Marketing,At-Risk,85,3097,True
+2023-12-01,Content Writer,Media & Marketing,At-Risk,85,4722,True
+2024-01-01,Content Writer,Media & Marketing,At-Risk,85,5618,True
+2024-02-01,Content Writer,Media & Marketing,At-Risk,85,3291,True
+2024-03-01,Content Writer,Media & Marketing,At-Risk,85,4653,True
+2024-04-01,Content Writer,Media & Marketing,At-Risk,85,5774,True
+2024-05-01,Content Writer,Media & Marketing,At-Risk,85,2427,True
+2024-06-01,Content Writer,Media & Marketing,At-Risk,85,2943,True
+2024-07-01,Content Writer,Media & Marketing,At-Risk,85,4822,True
+2024-08-01,Content Writer,Media & Marketing,At-Risk,85,4258,True
+2024-09-01,Content Writer,Media & Marketing,At-Risk,85,2305,True
+2024-10-01,Content Writer,Media & Marketing,At-Risk,85,4416,True
+2024-11-01,Content Writer,Media & Marketing,At-Risk,85,4490,True
+2024-12-01,Content Writer,Media & Marketing,At-Risk,85,2007,True
+2021-01-01,Data Entry Clerk,Administrative,At-Risk,92,6062,False
+2021-02-01,Data Entry Clerk,Administrative,At-Risk,92,7884,False
+2021-03-01,Data Entry Clerk,Administrative,At-Risk,92,4064,False
+2021-04-01,Data Entry Clerk,Administrative,At-Risk,92,6568,False
+2021-05-01,Data Entry Clerk,Administrative,At-Risk,92,6027,False
+2021-06-01,Data Entry Clerk,Administrative,At-Risk,92,6695,False
+2021-07-01,Data Entry Clerk,Administrative,At-Risk,92,5495,False
+2021-08-01,Data Entry Clerk,Administrative,At-Risk,92,4391,False
+2021-09-01,Data Entry Clerk,Administrative,At-Risk,92,8514,False
+2021-10-01,Data Entry Clerk,Administrative,At-Risk,92,8474,False
+2021-11-01,Data Entry Clerk,Administrative,At-Risk,92,7561,False
+2021-12-01,Data Entry Clerk,Administrative,At-Risk,92,6278,False
+2022-01-01,Data Entry Clerk,Administrative,At-Risk,92,7099,False
+2022-02-01,Data Entry Clerk,Administrative,At-Risk,92,4200,False
+2022-03-01,Data Entry Clerk,Administrative,At-Risk,92,8875,False
+2022-04-01,Data Entry Clerk,Administrative,At-Risk,92,7104,False
+2022-05-01,Data Entry Clerk,Administrative,At-Risk,92,8598,False
+2022-06-01,Data Entry Clerk,Administrative,At-Risk,92,6454,False
+2022-07-01,Data Entry Clerk,Administrative,At-Risk,92,7645,False
+2022-08-01,Data Entry Clerk,Administrative,At-Risk,92,4804,False
+2022-09-01,Data Entry Clerk,Administrative,At-Risk,92,6731,False
+2022-10-01,Data Entry Clerk,Administrative,At-Risk,92,6773,False
+2022-11-01,Data Entry Clerk,Administrative,At-Risk,92,5570,False
+2022-12-01,Data Entry Clerk,Administrative,At-Risk,92,7038,True
+2023-01-01,Data Entry Clerk,Administrative,At-Risk,92,4603,True
+2023-02-01,Data Entry Clerk,Administrative,At-Risk,92,4161,True
+2023-03-01,Data Entry Clerk,Administrative,At-Risk,92,3783,True
+2023-04-01,Data Entry Clerk,Administrative,At-Risk,92,4565,True
+2023-05-01,Data Entry Clerk,Administrative,At-Risk,92,4289,True
+2023-06-01,Data Entry Clerk,Administrative,At-Risk,92,3848,True
+2023-07-01,Data Entry Clerk,Administrative,At-Risk,92,4316,True
+2023-08-01,Data Entry Clerk,Administrative,At-Risk,92,4677,True
+2023-09-01,Data Entry Clerk,Administrative,At-Risk,92,4186,True
+2023-10-01,Data Entry Clerk,Administrative,At-Risk,92,4383,True
+2023-11-01,Data Entry Clerk,Administrative,At-Risk,92,4856,True
+2023-12-01,Data Entry Clerk,Administrative,At-Risk,92,3987,True
+2024-01-01,Data Entry Clerk,Administrative,At-Risk,92,4465,True
+2024-02-01,Data Entry Clerk,Administrative,At-Risk,92,4896,True
+2024-03-01,Data Entry Clerk,Administrative,At-Risk,92,3817,True
+2024-04-01,Data Entry Clerk,Administrative,At-Risk,92,3139,True
+2024-05-01,Data Entry Clerk,Administrative,At-Risk,92,4704,True
+2024-06-01,Data Entry Clerk,Administrative,At-Risk,92,3021,True
+2024-07-01,Data Entry Clerk,Administrative,At-Risk,92,3631,True
+2024-08-01,Data Entry Clerk,Administrative,At-Risk,92,2589,True
+2024-09-01,Data Entry Clerk,Administrative,At-Risk,92,4598,True
+2024-10-01,Data Entry Clerk,Administrative,At-Risk,92,4261,True
+2024-11-01,Data Entry Clerk,Administrative,At-Risk,92,3487,True
+2024-12-01,Data Entry Clerk,Administrative,At-Risk,92,2752,True
+2021-01-01,Customer Support Rep,Service,At-Risk,78,5853,False
+2021-02-01,Customer Support Rep,Service,At-Risk,78,8659,False
+2021-03-01,Customer Support Rep,Service,At-Risk,78,5291,False
+2021-04-01,Customer Support Rep,Service,At-Risk,78,7581,False
+2021-05-01,Customer Support Rep,Service,At-Risk,78,7457,False
+2021-06-01,Customer Support Rep,Service,At-Risk,78,5636,False
+2021-07-01,Customer Support Rep,Service,At-Risk,78,7696,False
+2021-08-01,Customer Support Rep,Service,At-Risk,78,6999,False
+2021-09-01,Customer Support Rep,Service,At-Risk,78,7152,False
+2021-10-01,Customer Support Rep,Service,At-Risk,78,4698,False
+2021-11-01,Customer Support Rep,Service,At-Risk,78,6160,False
+2021-12-01,Customer Support Rep,Service,At-Risk,78,8097,False
+2022-01-01,Customer Support Rep,Service,At-Risk,78,8737,False
+2022-02-01,Customer Support Rep,Service,At-Risk,78,4854,False
+2022-03-01,Customer Support Rep,Service,At-Risk,78,7474,False
+2022-04-01,Customer Support Rep,Service,At-Risk,78,5707,False
+2022-05-01,Customer Support Rep,Service,At-Risk,78,6777,False
+2022-06-01,Customer Support Rep,Service,At-Risk,78,5733,False
+2022-07-01,Customer Support Rep,Service,At-Risk,78,8931,False
+2022-08-01,Customer Support Rep,Service,At-Risk,78,7510,False
+2022-09-01,Customer Support Rep,Service,At-Risk,78,4202,False
+2022-10-01,Customer Support Rep,Service,At-Risk,78,7255,False
+2022-11-01,Customer Support Rep,Service,At-Risk,78,8218,False
+2022-12-01,Customer Support Rep,Service,At-Risk,78,8883,True
+2023-01-01,Customer Support Rep,Service,At-Risk,78,6100,True
+2023-02-01,Customer Support Rep,Service,At-Risk,78,3869,True
+2023-03-01,Customer Support Rep,Service,At-Risk,78,6352,True
+2023-04-01,Customer Support Rep,Service,At-Risk,78,3794,True
+2023-05-01,Customer Support Rep,Service,At-Risk,78,6666,True
+2023-06-01,Customer Support Rep,Service,At-Risk,78,4913,True
+2023-07-01,Customer Support Rep,Service,At-Risk,78,4348,True
+2023-08-01,Customer Support Rep,Service,At-Risk,78,3151,True
+2023-09-01,Customer Support Rep,Service,At-Risk,78,4075,True
+2023-10-01,Customer Support Rep,Service,At-Risk,78,5038,True
+2023-11-01,Customer Support Rep,Service,At-Risk,78,4875,True
+2023-12-01,Customer Support Rep,Service,At-Risk,78,3897,True
+2024-01-01,Customer Support Rep,Service,At-Risk,78,5637,True
+2024-02-01,Customer Support Rep,Service,At-Risk,78,2871,True
+2024-03-01,Customer Support Rep,Service,At-Risk,78,2959,True
+2024-04-01,Customer Support Rep,Service,At-Risk,78,4470,True
+2024-05-01,Customer Support Rep,Service,At-Risk,78,4655,True
+2024-06-01,Customer Support Rep,Service,At-Risk,78,4384,True
+2024-07-01,Customer Support Rep,Service,At-Risk,78,4180,True
+2024-08-01,Customer Support Rep,Service,At-Risk,78,3671,True
+2024-09-01,Customer Support Rep,Service,At-Risk,78,4087,True
+2024-10-01,Customer Support Rep,Service,At-Risk,78,4091,True
+2024-11-01,Customer Support Rep,Service,At-Risk,78,2793,True
+2024-12-01,Customer Support Rep,Service,At-Risk,78,1846,True
+2021-01-01,Junior Programmer,Technology,At-Risk,71,6557,False
+2021-02-01,Junior Programmer,Technology,At-Risk,71,4098,False
+2021-03-01,Junior Programmer,Technology,At-Risk,71,6200,False
+2021-04-01,Junior Programmer,Technology,At-Risk,71,6961,False
+2021-05-01,Junior Programmer,Technology,At-Risk,71,8973,False
+2021-06-01,Junior Programmer,Technology,At-Risk,71,8433,False
+2021-07-01,Junior Programmer,Technology,At-Risk,71,7777,False
+2021-08-01,Junior Programmer,Technology,At-Risk,71,6869,False
+2021-09-01,Junior Programmer,Technology,At-Risk,71,7234,False
+2021-10-01,Junior Programmer,Technology,At-Risk,71,7791,False
+2021-11-01,Junior Programmer,Technology,At-Risk,71,4956,False
+2021-12-01,Junior Programmer,Technology,At-Risk,71,8067,False
+2022-01-01,Junior Programmer,Technology,At-Risk,71,4160,False
+2022-02-01,Junior Programmer,Technology,At-Risk,71,8493,False
+2022-03-01,Junior Programmer,Technology,At-Risk,71,5300,False
+2022-04-01,Junior Programmer,Technology,At-Risk,71,8911,False
+2022-05-01,Junior Programmer,Technology,At-Risk,71,7987,False
+2022-06-01,Junior Programmer,Technology,At-Risk,71,5527,False
+2022-07-01,Junior Programmer,Technology,At-Risk,71,5218,False
+2022-08-01,Junior Programmer,Technology,At-Risk,71,8496,False
+2022-09-01,Junior Programmer,Technology,At-Risk,71,8735,False
+2022-10-01,Junior Programmer,Technology,At-Risk,71,7104,False
+2022-11-01,Junior Programmer,Technology,At-Risk,71,6735,False
+2022-12-01,Junior Programmer,Technology,At-Risk,71,8570,True
+2023-01-01,Junior Programmer,Technology,At-Risk,71,7917,True
+2023-02-01,Junior Programmer,Technology,At-Risk,71,5863,True
+2023-03-01,Junior Programmer,Technology,At-Risk,71,6768,True
+2023-04-01,Junior Programmer,Technology,At-Risk,71,6425,True
+2023-05-01,Junior Programmer,Technology,At-Risk,71,7858,True
+2023-06-01,Junior Programmer,Technology,At-Risk,71,4431,True
+2023-07-01,Junior Programmer,Technology,At-Risk,71,5964,True
+2023-08-01,Junior Programmer,Technology,At-Risk,71,6959,True
+2023-09-01,Junior Programmer,Technology,At-Risk,71,4918,True
+2023-10-01,Junior Programmer,Technology,At-Risk,71,3843,True
+2023-11-01,Junior Programmer,Technology,At-Risk,71,3926,True
+2023-12-01,Junior Programmer,Technology,At-Risk,71,3811,True
+2024-01-01,Junior Programmer,Technology,At-Risk,71,3164,True
+2024-02-01,Junior Programmer,Technology,At-Risk,71,5130,True
+2024-03-01,Junior Programmer,Technology,At-Risk,71,3120,True
+2024-04-01,Junior Programmer,Technology,At-Risk,71,2869,True
+2024-05-01,Junior Programmer,Technology,At-Risk,71,2975,True
+2024-06-01,Junior Programmer,Technology,At-Risk,71,2324,True
+2024-07-01,Junior Programmer,Technology,At-Risk,71,2781,True
+2024-08-01,Junior Programmer,Technology,At-Risk,71,3366,True
+2024-09-01,Junior Programmer,Technology,At-Risk,71,4641,True
+2024-10-01,Junior Programmer,Technology,At-Risk,71,3409,True
+2024-11-01,Junior Programmer,Technology,At-Risk,71,3489,True
+2024-12-01,Junior Programmer,Technology,At-Risk,71,2463,True
+2021-01-01,Graphic Designer,Creative,At-Risk,68,8341,False
+2021-02-01,Graphic Designer,Creative,At-Risk,68,6806,False
+2021-03-01,Graphic Designer,Creative,At-Risk,68,4537,False
+2021-04-01,Graphic Designer,Creative,At-Risk,68,5841,False
+2021-05-01,Graphic Designer,Creative,At-Risk,68,6455,False
+2021-06-01,Graphic Designer,Creative,At-Risk,68,4524,False
+2021-07-01,Graphic Designer,Creative,At-Risk,68,6950,False
+2021-08-01,Graphic Designer,Creative,At-Risk,68,8131,False
+2021-09-01,Graphic Designer,Creative,At-Risk,68,8780,False
+2021-10-01,Graphic Designer,Creative,At-Risk,68,8115,False
+2021-11-01,Graphic Designer,Creative,At-Risk,68,6368,False
+2021-12-01,Graphic Designer,Creative,At-Risk,68,7847,False
+2022-01-01,Graphic Designer,Creative,At-Risk,68,8495,False
+2022-02-01,Graphic Designer,Creative,At-Risk,68,6701,False
+2022-03-01,Graphic Designer,Creative,At-Risk,68,4971,False
+2022-04-01,Graphic Designer,Creative,At-Risk,68,5166,False
+2022-05-01,Graphic Designer,Creative,At-Risk,68,8929,False
+2022-06-01,Graphic Designer,Creative,At-Risk,68,6774,False
+2022-07-01,Graphic Designer,Creative,At-Risk,68,5982,False
+2022-08-01,Graphic Designer,Creative,At-Risk,68,4853,False
+2022-09-01,Graphic Designer,Creative,At-Risk,68,8146,False
+2022-10-01,Graphic Designer,Creative,At-Risk,68,7736,False
+2022-11-01,Graphic Designer,Creative,At-Risk,68,7769,False
+2022-12-01,Graphic Designer,Creative,At-Risk,68,5014,True
+2023-01-01,Graphic Designer,Creative,At-Risk,68,5032,True
+2023-02-01,Graphic Designer,Creative,At-Risk,68,7183,True
+2023-03-01,Graphic Designer,Creative,At-Risk,68,5718,True
+2023-04-01,Graphic Designer,Creative,At-Risk,68,6018,True
+2023-05-01,Graphic Designer,Creative,At-Risk,68,3408,True
+2023-06-01,Graphic Designer,Creative,At-Risk,68,6725,True
+2023-07-01,Graphic Designer,Creative,At-Risk,68,6841,True
+2023-08-01,Graphic Designer,Creative,At-Risk,68,7170,True
+2023-09-01,Graphic Designer,Creative,At-Risk,68,3930,True
+2023-10-01,Graphic Designer,Creative,At-Risk,68,2898,True
+2023-11-01,Graphic Designer,Creative,At-Risk,68,5757,True
+2023-12-01,Graphic Designer,Creative,At-Risk,68,3371,True
+2024-01-01,Graphic Designer,Creative,At-Risk,68,2537,True
+2024-02-01,Graphic Designer,Creative,At-Risk,68,3493,True
+2024-03-01,Graphic Designer,Creative,At-Risk,68,2893,True
+2024-04-01,Graphic Designer,Creative,At-Risk,68,4993,True
+2024-05-01,Graphic Designer,Creative,At-Risk,68,3868,True
+2024-06-01,Graphic Designer,Creative,At-Risk,68,2467,True
+2024-07-01,Graphic Designer,Creative,At-Risk,68,5499,True
+2024-08-01,Graphic Designer,Creative,At-Risk,68,4526,True
+2024-09-01,Graphic Designer,Creative,At-Risk,68,2469,True
+2024-10-01,Graphic Designer,Creative,At-Risk,68,2929,True
+2024-11-01,Graphic Designer,Creative,At-Risk,68,3976,True
+2024-12-01,Graphic Designer,Creative,At-Risk,68,3144,True
+2021-01-01,Financial Analyst,Finance,At-Risk,65,5243,False
+2021-02-01,Financial Analyst,Finance,At-Risk,65,7118,False
+2021-03-01,Financial Analyst,Finance,At-Risk,65,6141,False
+2021-04-01,Financial Analyst,Finance,At-Risk,65,7059,False
+2021-05-01,Financial Analyst,Finance,At-Risk,65,8548,False
+2021-06-01,Financial Analyst,Finance,At-Risk,65,6959,False
+2021-07-01,Financial Analyst,Finance,At-Risk,65,6265,False
+2021-08-01,Financial Analyst,Finance,At-Risk,65,6479,False
+2021-09-01,Financial Analyst,Finance,At-Risk,65,8646,False
+2021-10-01,Financial Analyst,Finance,At-Risk,65,5635,False
+2021-11-01,Financial Analyst,Finance,At-Risk,65,5757,False
+2021-12-01,Financial Analyst,Finance,At-Risk,65,8452,False
+2022-01-01,Financial Analyst,Finance,At-Risk,65,6070,False
+2022-02-01,Financial Analyst,Finance,At-Risk,65,6849,False
+2022-03-01,Financial Analyst,Finance,At-Risk,65,7251,False
+2022-04-01,Financial Analyst,Finance,At-Risk,65,7730,False
+2022-05-01,Financial Analyst,Finance,At-Risk,65,6489,False
+2022-06-01,Financial Analyst,Finance,At-Risk,65,5631,False
+2022-07-01,Financial Analyst,Finance,At-Risk,65,6816,False
+2022-08-01,Financial Analyst,Finance,At-Risk,65,5015,False
+2022-09-01,Financial Analyst,Finance,At-Risk,65,5348,False
+2022-10-01,Financial Analyst,Finance,At-Risk,65,8611,False
+2022-11-01,Financial Analyst,Finance,At-Risk,65,7087,False
+2022-12-01,Financial Analyst,Finance,At-Risk,65,7446,True
+2023-01-01,Financial Analyst,Finance,At-Risk,65,8946,True
+2023-02-01,Financial Analyst,Finance,At-Risk,65,7527,True
+2023-03-01,Financial Analyst,Finance,At-Risk,65,5291,True
+2023-04-01,Financial Analyst,Finance,At-Risk,65,5267,True
+2023-05-01,Financial Analyst,Finance,At-Risk,65,6157,True
+2023-06-01,Financial Analyst,Finance,At-Risk,65,6204,True
+2023-07-01,Financial Analyst,Finance,At-Risk,65,6187,True
+2023-08-01,Financial Analyst,Finance,At-Risk,65,5221,True
+2023-09-01,Financial Analyst,Finance,At-Risk,65,5094,True
+2023-10-01,Financial Analyst,Finance,At-Risk,65,4566,True
+2023-11-01,Financial Analyst,Finance,At-Risk,65,3337,True
+2023-12-01,Financial Analyst,Finance,At-Risk,65,3778,True
+2024-01-01,Financial Analyst,Finance,At-Risk,65,2648,True
+2024-02-01,Financial Analyst,Finance,At-Risk,65,4927,True
+2024-03-01,Financial Analyst,Finance,At-Risk,65,3798,True
+2024-04-01,Financial Analyst,Finance,At-Risk,65,3080,True
+2024-05-01,Financial Analyst,Finance,At-Risk,65,4095,True
+2024-06-01,Financial Analyst,Finance,At-Risk,65,3810,True
+2024-07-01,Financial Analyst,Finance,At-Risk,65,4177,True
+2024-08-01,Financial Analyst,Finance,At-Risk,65,4066,True
+2024-09-01,Financial Analyst,Finance,At-Risk,65,3137,True
+2024-10-01,Financial Analyst,Finance,At-Risk,65,3943,True
+2024-11-01,Financial Analyst,Finance,At-Risk,65,4047,True
+2024-12-01,Financial Analyst,Finance,At-Risk,65,3064,True
+2021-01-01,Paralegal,Legal,At-Risk,72,7952,False
+2021-02-01,Paralegal,Legal,At-Risk,72,4595,False
+2021-03-01,Paralegal,Legal,At-Risk,72,4728,False
+2021-04-01,Paralegal,Legal,At-Risk,72,5365,False
+2021-05-01,Paralegal,Legal,At-Risk,72,8492,False
+2021-06-01,Paralegal,Legal,At-Risk,72,4698,False
+2021-07-01,Paralegal,Legal,At-Risk,72,4395,False
+2021-08-01,Paralegal,Legal,At-Risk,72,8171,False
+2021-09-01,Paralegal,Legal,At-Risk,72,8360,False
+2021-10-01,Paralegal,Legal,At-Risk,72,6502,False
+2021-11-01,Paralegal,Legal,At-Risk,72,5819,False
+2021-12-01,Paralegal,Legal,At-Risk,72,4717,False
+2022-01-01,Paralegal,Legal,At-Risk,72,6782,False
+2022-02-01,Paralegal,Legal,At-Risk,72,8946,False
+2022-03-01,Paralegal,Legal,At-Risk,72,7577,False
+2022-04-01,Paralegal,Legal,At-Risk,72,4143,False
+2022-05-01,Paralegal,Legal,At-Risk,72,8980,False
+2022-06-01,Paralegal,Legal,At-Risk,72,7140,False
+2022-07-01,Paralegal,Legal,At-Risk,72,8491,False
+2022-08-01,Paralegal,Legal,At-Risk,72,6938,False
+2022-09-01,Paralegal,Legal,At-Risk,72,7636,False
+2022-10-01,Paralegal,Legal,At-Risk,72,7222,False
+2022-11-01,Paralegal,Legal,At-Risk,72,5167,False
+2022-12-01,Paralegal,Legal,At-Risk,72,6104,True
+2023-01-01,Paralegal,Legal,At-Risk,72,7444,True
+2023-02-01,Paralegal,Legal,At-Risk,72,8117,True
+2023-03-01,Paralegal,Legal,At-Risk,72,4189,True
+2023-04-01,Paralegal,Legal,At-Risk,72,7272,True
+2023-05-01,Paralegal,Legal,At-Risk,72,4353,True
+2023-06-01,Paralegal,Legal,At-Risk,72,6513,True
+2023-07-01,Paralegal,Legal,At-Risk,72,3835,True
+2023-08-01,Paralegal,Legal,At-Risk,72,5910,True
+2023-09-01,Paralegal,Legal,At-Risk,72,3634,True
+2023-10-01,Paralegal,Legal,At-Risk,72,5051,True
+2023-11-01,Paralegal,Legal,At-Risk,72,5382,True
+2023-12-01,Paralegal,Legal,At-Risk,72,4372,True
+2024-01-01,Paralegal,Legal,At-Risk,72,4164,True
+2024-02-01,Paralegal,Legal,At-Risk,72,5526,True
+2024-03-01,Paralegal,Legal,At-Risk,72,3598,True
+2024-04-01,Paralegal,Legal,At-Risk,72,4581,True
+2024-05-01,Paralegal,Legal,At-Risk,72,4173,True
+2024-06-01,Paralegal,Legal,At-Risk,72,4493,True
+2024-07-01,Paralegal,Legal,At-Risk,72,3930,True
+2024-08-01,Paralegal,Legal,At-Risk,72,3888,True
+2024-09-01,Paralegal,Legal,At-Risk,72,4638,True
+2024-10-01,Paralegal,Legal,At-Risk,72,2725,True
+2024-11-01,Paralegal,Legal,At-Risk,72,2041,True
+2024-12-01,Paralegal,Legal,At-Risk,72,2718,True
+2021-01-01,Translator,Language Services,At-Risk,88,5996,False
+2021-02-01,Translator,Language Services,At-Risk,88,8285,False
+2021-03-01,Translator,Language Services,At-Risk,88,4504,False
+2021-04-01,Translator,Language Services,At-Risk,88,5214,False
+2021-05-01,Translator,Language Services,At-Risk,88,5531,False
+2021-06-01,Translator,Language Services,At-Risk,88,7440,False
+2021-07-01,Translator,Language Services,At-Risk,88,4823,False
+2021-08-01,Translator,Language Services,At-Risk,88,4928,False
+2021-09-01,Translator,Language Services,At-Risk,88,4133,False
+2021-10-01,Translator,Language Services,At-Risk,88,6105,False
+2021-11-01,Translator,Language Services,At-Risk,88,7627,False
+2021-12-01,Translator,Language Services,At-Risk,88,8780,False
+2022-01-01,Translator,Language Services,At-Risk,88,5852,False
+2022-02-01,Translator,Language Services,At-Risk,88,8910,False
+2022-03-01,Translator,Language Services,At-Risk,88,8175,False
+2022-04-01,Translator,Language Services,At-Risk,88,6933,False
+2022-05-01,Translator,Language Services,At-Risk,88,7284,False
+2022-06-01,Translator,Language Services,At-Risk,88,8298,False
+2022-07-01,Translator,Language Services,At-Risk,88,6811,False
+2022-08-01,Translator,Language Services,At-Risk,88,5250,False
+2022-09-01,Translator,Language Services,At-Risk,88,7512,False
+2022-10-01,Translator,Language Services,At-Risk,88,5256,False
+2022-11-01,Translator,Language Services,At-Risk,88,7376,False
+2022-12-01,Translator,Language Services,At-Risk,88,8228,True
+2023-01-01,Translator,Language Services,At-Risk,88,7532,True
+2023-02-01,Translator,Language Services,At-Risk,88,6605,True
+2023-03-01,Translator,Language Services,At-Risk,88,5325,True
+2023-04-01,Translator,Language Services,At-Risk,88,3823,True
+2023-05-01,Translator,Language Services,At-Risk,88,3875,True
+2023-06-01,Translator,Language Services,At-Risk,88,4018,True
+2023-07-01,Translator,Language Services,At-Risk,88,6465,True
+2023-08-01,Translator,Language Services,At-Risk,88,3256,True
+2023-09-01,Translator,Language Services,At-Risk,88,5888,True
+2023-10-01,Translator,Language Services,At-Risk,88,4976,True
+2023-11-01,Translator,Language Services,At-Risk,88,3263,True
+2023-12-01,Translator,Language Services,At-Risk,88,5529,True
+2024-01-01,Translator,Language Services,At-Risk,88,2910,True
+2024-02-01,Translator,Language Services,At-Risk,88,3817,True
+2024-03-01,Translator,Language Services,At-Risk,88,4678,True
+2024-04-01,Translator,Language Services,At-Risk,88,5141,True
+2024-05-01,Translator,Language Services,At-Risk,88,2914,True
+2024-06-01,Translator,Language Services,At-Risk,88,4108,True
+2024-07-01,Translator,Language Services,At-Risk,88,5266,True
+2024-08-01,Translator,Language Services,At-Risk,88,4593,True
+2024-09-01,Translator,Language Services,At-Risk,88,4946,True
+2024-10-01,Translator,Language Services,At-Risk,88,2615,True
+2024-11-01,Translator,Language Services,At-Risk,88,2136,True
+2024-12-01,Translator,Language Services,At-Risk,88,4305,True
+2021-01-01,Recruiter,HR,At-Risk,61,6756,False
+2021-02-01,Recruiter,HR,At-Risk,61,5668,False
+2021-03-01,Recruiter,HR,At-Risk,61,5460,False
+2021-04-01,Recruiter,HR,At-Risk,61,7636,False
+2021-05-01,Recruiter,HR,At-Risk,61,6724,False
+2021-06-01,Recruiter,HR,At-Risk,61,8809,False
+2021-07-01,Recruiter,HR,At-Risk,61,8178,False
+2021-08-01,Recruiter,HR,At-Risk,61,6048,False
+2021-09-01,Recruiter,HR,At-Risk,61,8146,False
+2021-10-01,Recruiter,HR,At-Risk,61,8780,False
+2021-11-01,Recruiter,HR,At-Risk,61,4716,False
+2021-12-01,Recruiter,HR,At-Risk,61,8544,False
+2022-01-01,Recruiter,HR,At-Risk,61,8976,False
+2022-02-01,Recruiter,HR,At-Risk,61,8583,False
+2022-03-01,Recruiter,HR,At-Risk,61,5823,False
+2022-04-01,Recruiter,HR,At-Risk,61,6081,False
+2022-05-01,Recruiter,HR,At-Risk,61,7419,False
+2022-06-01,Recruiter,HR,At-Risk,61,5574,False
+2022-07-01,Recruiter,HR,At-Risk,61,4249,False
+2022-08-01,Recruiter,HR,At-Risk,61,4673,False
+2022-09-01,Recruiter,HR,At-Risk,61,8533,False
+2022-10-01,Recruiter,HR,At-Risk,61,6165,False
+2022-11-01,Recruiter,HR,At-Risk,61,4770,False
+2022-12-01,Recruiter,HR,At-Risk,61,7655,True
+2023-01-01,Recruiter,HR,At-Risk,61,5864,True
+2023-02-01,Recruiter,HR,At-Risk,61,3788,True
+2023-03-01,Recruiter,HR,At-Risk,61,7928,True
+2023-04-01,Recruiter,HR,At-Risk,61,7688,True
+2023-05-01,Recruiter,HR,At-Risk,61,6605,True
+2023-06-01,Recruiter,HR,At-Risk,61,6919,True
+2023-07-01,Recruiter,HR,At-Risk,61,7447,True
+2023-08-01,Recruiter,HR,At-Risk,61,7610,True
+2023-09-01,Recruiter,HR,At-Risk,61,4124,True
+2023-10-01,Recruiter,HR,At-Risk,61,3901,True
+2023-11-01,Recruiter,HR,At-Risk,61,6386,True
+2023-12-01,Recruiter,HR,At-Risk,61,5805,True
+2024-01-01,Recruiter,HR,At-Risk,61,3531,True
+2024-02-01,Recruiter,HR,At-Risk,61,5807,True
+2024-03-01,Recruiter,HR,At-Risk,61,4229,True
+2024-04-01,Recruiter,HR,At-Risk,61,2757,True
+2024-05-01,Recruiter,HR,At-Risk,61,3873,True
+2024-06-01,Recruiter,HR,At-Risk,61,3694,True
+2024-07-01,Recruiter,HR,At-Risk,61,4382,True
+2024-08-01,Recruiter,HR,At-Risk,61,4195,True
+2024-09-01,Recruiter,HR,At-Risk,61,3138,True
+2024-10-01,Recruiter,HR,At-Risk,61,3959,True
+2024-11-01,Recruiter,HR,At-Risk,61,2276,True
+2024-12-01,Recruiter,HR,At-Risk,61,2704,True
+2021-01-01,Market Research Analyst,Marketing,At-Risk,67,5887,False
+2021-02-01,Market Research Analyst,Marketing,At-Risk,67,7266,False
+2021-03-01,Market Research Analyst,Marketing,At-Risk,67,4666,False
+2021-04-01,Market Research Analyst,Marketing,At-Risk,67,8188,False
+2021-05-01,Market Research Analyst,Marketing,At-Risk,67,4671,False
+2021-06-01,Market Research Analyst,Marketing,At-Risk,67,5969,False
+2021-07-01,Market Research Analyst,Marketing,At-Risk,67,8156,False
+2021-08-01,Market Research Analyst,Marketing,At-Risk,67,7122,False
+2021-09-01,Market Research Analyst,Marketing,At-Risk,67,8699,False
+2021-10-01,Market Research Analyst,Marketing,At-Risk,67,8777,False
+2021-11-01,Market Research Analyst,Marketing,At-Risk,67,7900,False
+2021-12-01,Market Research Analyst,Marketing,At-Risk,67,4523,False
+2022-01-01,Market Research Analyst,Marketing,At-Risk,67,6393,False
+2022-02-01,Market Research Analyst,Marketing,At-Risk,67,7117,False
+2022-03-01,Market Research Analyst,Marketing,At-Risk,67,6593,False
+2022-04-01,Market Research Analyst,Marketing,At-Risk,67,5968,False
+2022-05-01,Market Research Analyst,Marketing,At-Risk,67,5753,False
+2022-06-01,Market Research Analyst,Marketing,At-Risk,67,6296,False
+2022-07-01,Market Research Analyst,Marketing,At-Risk,67,6261,False
+2022-08-01,Market Research Analyst,Marketing,At-Risk,67,6286,False
+2022-09-01,Market Research Analyst,Marketing,At-Risk,67,8202,False
+2022-10-01,Market Research Analyst,Marketing,At-Risk,67,6878,False
+2022-11-01,Market Research Analyst,Marketing,At-Risk,67,8143,False
+2022-12-01,Market Research Analyst,Marketing,At-Risk,67,6883,True
+2023-01-01,Market Research Analyst,Marketing,At-Risk,67,6164,True
+2023-02-01,Market Research Analyst,Marketing,At-Risk,67,5446,True
+2023-03-01,Market Research Analyst,Marketing,At-Risk,67,3824,True
+2023-04-01,Market Research Analyst,Marketing,At-Risk,67,7397,True
+2023-05-01,Market Research Analyst,Marketing,At-Risk,67,6792,True
+2023-06-01,Market Research Analyst,Marketing,At-Risk,67,6337,True
+2023-07-01,Market Research Analyst,Marketing,At-Risk,67,6474,True
+2023-08-01,Market Research Analyst,Marketing,At-Risk,67,7336,True
+2023-09-01,Market Research Analyst,Marketing,At-Risk,67,4587,True
+2023-10-01,Market Research Analyst,Marketing,At-Risk,67,3758,True
+2023-11-01,Market Research Analyst,Marketing,At-Risk,67,4006,True
+2023-12-01,Market Research Analyst,Marketing,At-Risk,67,5574,True
+2024-01-01,Market Research Analyst,Marketing,At-Risk,67,3285,True
+2024-02-01,Market Research Analyst,Marketing,At-Risk,67,2488,True
+2024-03-01,Market Research Analyst,Marketing,At-Risk,67,4900,True
+2024-04-01,Market Research Analyst,Marketing,At-Risk,67,3341,True
+2024-05-01,Market Research Analyst,Marketing,At-Risk,67,2520,True
+2024-06-01,Market Research Analyst,Marketing,At-Risk,67,3618,True
+2024-07-01,Market Research Analyst,Marketing,At-Risk,67,3132,True
+2024-08-01,Market Research Analyst,Marketing,At-Risk,67,4294,True
+2024-09-01,Market Research Analyst,Marketing,At-Risk,67,3302,True
+2024-10-01,Market Research Analyst,Marketing,At-Risk,67,3548,True
+2024-11-01,Market Research Analyst,Marketing,At-Risk,67,2713,True
+2024-12-01,Market Research Analyst,Marketing,At-Risk,67,3360,True
+2021-01-01,Project Manager,Management,Stable,38,7284,False
+2021-02-01,Project Manager,Management,Stable,38,4175,False
+2021-03-01,Project Manager,Management,Stable,38,4631,False
+2021-04-01,Project Manager,Management,Stable,38,5363,False
+2021-05-01,Project Manager,Management,Stable,38,5501,False
+2021-06-01,Project Manager,Management,Stable,38,5114,False
+2021-07-01,Project Manager,Management,Stable,38,6191,False
+2021-08-01,Project Manager,Management,Stable,38,5969,False
+2021-09-01,Project Manager,Management,Stable,38,4191,False
+2021-10-01,Project Manager,Management,Stable,38,3675,False
+2021-11-01,Project Manager,Management,Stable,38,6470,False
+2021-12-01,Project Manager,Management,Stable,38,3253,False
+2022-01-01,Project Manager,Management,Stable,38,3922,False
+2022-02-01,Project Manager,Management,Stable,38,4385,False
+2022-03-01,Project Manager,Management,Stable,38,4148,False
+2022-04-01,Project Manager,Management,Stable,38,3221,False
+2022-05-01,Project Manager,Management,Stable,38,4398,False
+2022-06-01,Project Manager,Management,Stable,38,5445,False
+2022-07-01,Project Manager,Management,Stable,38,5775,False
+2022-08-01,Project Manager,Management,Stable,38,5812,False
+2022-09-01,Project Manager,Management,Stable,38,3345,False
+2022-10-01,Project Manager,Management,Stable,38,4867,False
+2022-11-01,Project Manager,Management,Stable,38,5357,False
+2022-12-01,Project Manager,Management,Stable,38,4632,True
+2023-01-01,Project Manager,Management,Stable,38,3354,True
+2023-02-01,Project Manager,Management,Stable,38,5922,True
+2023-03-01,Project Manager,Management,Stable,38,6602,True
+2023-04-01,Project Manager,Management,Stable,38,4744,True
+2023-05-01,Project Manager,Management,Stable,38,4980,True
+2023-06-01,Project Manager,Management,Stable,38,5776,True
+2023-07-01,Project Manager,Management,Stable,38,6270,True
+2023-08-01,Project Manager,Management,Stable,38,4468,True
+2023-09-01,Project Manager,Management,Stable,38,5474,True
+2023-10-01,Project Manager,Management,Stable,38,5930,True
+2023-11-01,Project Manager,Management,Stable,38,5275,True
+2023-12-01,Project Manager,Management,Stable,38,4401,True
+2024-01-01,Project Manager,Management,Stable,38,5576,True
+2024-02-01,Project Manager,Management,Stable,38,4670,True
+2024-03-01,Project Manager,Management,Stable,38,3640,True
+2024-04-01,Project Manager,Management,Stable,38,5526,True
+2024-05-01,Project Manager,Management,Stable,38,5774,True
+2024-06-01,Project Manager,Management,Stable,38,5533,True
+2024-07-01,Project Manager,Management,Stable,38,4120,True
+2024-08-01,Project Manager,Management,Stable,38,4027,True
+2024-09-01,Project Manager,Management,Stable,38,4589,True
+2024-10-01,Project Manager,Management,Stable,38,3537,True
+2024-11-01,Project Manager,Management,Stable,38,6053,True
+2024-12-01,Project Manager,Management,Stable,38,6903,True
+2021-01-01,Accountant,Finance,Stable,45,3817,False
+2021-02-01,Accountant,Finance,Stable,45,5286,False
+2021-03-01,Accountant,Finance,Stable,45,4815,False
+2021-04-01,Accountant,Finance,Stable,45,7018,False
+2021-05-01,Accountant,Finance,Stable,45,6494,False
+2021-06-01,Accountant,Finance,Stable,45,4006,False
+2021-07-01,Accountant,Finance,Stable,45,3820,False
+2021-08-01,Accountant,Finance,Stable,45,4174,False
+2021-09-01,Accountant,Finance,Stable,45,4650,False
+2021-10-01,Accountant,Finance,Stable,45,5253,False
+2021-11-01,Accountant,Finance,Stable,45,4915,False
+2021-12-01,Accountant,Finance,Stable,45,5740,False
+2022-01-01,Accountant,Finance,Stable,45,5277,False
+2022-02-01,Accountant,Finance,Stable,45,6454,False
+2022-03-01,Accountant,Finance,Stable,45,4335,False
+2022-04-01,Accountant,Finance,Stable,45,4303,False
+2022-05-01,Accountant,Finance,Stable,45,4913,False
+2022-06-01,Accountant,Finance,Stable,45,4256,False
+2022-07-01,Accountant,Finance,Stable,45,6735,False
+2022-08-01,Accountant,Finance,Stable,45,4074,False
+2022-09-01,Accountant,Finance,Stable,45,5060,False
+2022-10-01,Accountant,Finance,Stable,45,4847,False
+2022-11-01,Accountant,Finance,Stable,45,4353,False
+2022-12-01,Accountant,Finance,Stable,45,6109,True
+2023-01-01,Accountant,Finance,Stable,45,4607,True
+2023-02-01,Accountant,Finance,Stable,45,6769,True
+2023-03-01,Accountant,Finance,Stable,45,6342,True
+2023-04-01,Accountant,Finance,Stable,45,5019,True
+2023-05-01,Accountant,Finance,Stable,45,6993,True
+2023-06-01,Accountant,Finance,Stable,45,3142,True
+2023-07-01,Accountant,Finance,Stable,45,4988,True
+2023-08-01,Accountant,Finance,Stable,45,4910,True
+2023-09-01,Accountant,Finance,Stable,45,4444,True
+2023-10-01,Accountant,Finance,Stable,45,4742,True
+2023-11-01,Accountant,Finance,Stable,45,6106,True
+2023-12-01,Accountant,Finance,Stable,45,3684,True
+2024-01-01,Accountant,Finance,Stable,45,3175,True
+2024-02-01,Accountant,Finance,Stable,45,4888,True
+2024-03-01,Accountant,Finance,Stable,45,6393,True
+2024-04-01,Accountant,Finance,Stable,45,6936,True
+2024-05-01,Accountant,Finance,Stable,45,6126,True
+2024-06-01,Accountant,Finance,Stable,45,3579,True
+2024-07-01,Accountant,Finance,Stable,45,6623,True
+2024-08-01,Accountant,Finance,Stable,45,4980,True
+2024-09-01,Accountant,Finance,Stable,45,6129,True
+2024-10-01,Accountant,Finance,Stable,45,6004,True
+2024-11-01,Accountant,Finance,Stable,45,3165,True
+2024-12-01,Accountant,Finance,Stable,45,6713,True
+2021-01-01,Sales Representative,Sales,Stable,42,5780,False
+2021-02-01,Sales Representative,Sales,Stable,42,5613,False
+2021-03-01,Sales Representative,Sales,Stable,42,6764,False
+2021-04-01,Sales Representative,Sales,Stable,42,4432,False
+2021-05-01,Sales Representative,Sales,Stable,42,6431,False
+2021-06-01,Sales Representative,Sales,Stable,42,3410,False
+2021-07-01,Sales Representative,Sales,Stable,42,4854,False
+2021-08-01,Sales Representative,Sales,Stable,42,6251,False
+2021-09-01,Sales Representative,Sales,Stable,42,3356,False
+2021-10-01,Sales Representative,Sales,Stable,42,3167,False
+2021-11-01,Sales Representative,Sales,Stable,42,6762,False
+2021-12-01,Sales Representative,Sales,Stable,42,3741,False
+2022-01-01,Sales Representative,Sales,Stable,42,6707,False
+2022-02-01,Sales Representative,Sales,Stable,42,6261,False
+2022-03-01,Sales Representative,Sales,Stable,42,5352,False
+2022-04-01,Sales Representative,Sales,Stable,42,3643,False
+2022-05-01,Sales Representative,Sales,Stable,42,3545,False
+2022-06-01,Sales Representative,Sales,Stable,42,3708,False
+2022-07-01,Sales Representative,Sales,Stable,42,4148,False
+2022-08-01,Sales Representative,Sales,Stable,42,4731,False
+2022-09-01,Sales Representative,Sales,Stable,42,3326,False
+2022-10-01,Sales Representative,Sales,Stable,42,3497,False
+2022-11-01,Sales Representative,Sales,Stable,42,7134,False
+2022-12-01,Sales Representative,Sales,Stable,42,4267,True
+2023-01-01,Sales Representative,Sales,Stable,42,6070,True
+2023-02-01,Sales Representative,Sales,Stable,42,7087,True
+2023-03-01,Sales Representative,Sales,Stable,42,4410,True
+2023-04-01,Sales Representative,Sales,Stable,42,5428,True
+2023-05-01,Sales Representative,Sales,Stable,42,4429,True
+2023-06-01,Sales Representative,Sales,Stable,42,5200,True
+2023-07-01,Sales Representative,Sales,Stable,42,4202,True
+2023-08-01,Sales Representative,Sales,Stable,42,5053,True
+2023-09-01,Sales Representative,Sales,Stable,42,5903,True
+2023-10-01,Sales Representative,Sales,Stable,42,3461,True
+2023-11-01,Sales Representative,Sales,Stable,42,5666,True
+2023-12-01,Sales Representative,Sales,Stable,42,5830,True
+2024-01-01,Sales Representative,Sales,Stable,42,6080,True
+2024-02-01,Sales Representative,Sales,Stable,42,3974,True
+2024-03-01,Sales Representative,Sales,Stable,42,6353,True
+2024-04-01,Sales Representative,Sales,Stable,42,3586,True
+2024-05-01,Sales Representative,Sales,Stable,42,6701,True
+2024-06-01,Sales Representative,Sales,Stable,42,7223,True
+2024-07-01,Sales Representative,Sales,Stable,42,3638,True
+2024-08-01,Sales Representative,Sales,Stable,42,4921,True
+2024-09-01,Sales Representative,Sales,Stable,42,5527,True
+2024-10-01,Sales Representative,Sales,Stable,42,4989,True
+2024-11-01,Sales Representative,Sales,Stable,42,6325,True
+2024-12-01,Sales Representative,Sales,Stable,42,3164,True
+2021-01-01,HR Manager,HR,Stable,35,4763,False
+2021-02-01,HR Manager,HR,Stable,35,4421,False
+2021-03-01,HR Manager,HR,Stable,35,5967,False
+2021-04-01,HR Manager,HR,Stable,35,5975,False
+2021-05-01,HR Manager,HR,Stable,35,6740,False
+2021-06-01,HR Manager,HR,Stable,35,4012,False
+2021-07-01,HR Manager,HR,Stable,35,5545,False
+2021-08-01,HR Manager,HR,Stable,35,4556,False
+2021-09-01,HR Manager,HR,Stable,35,5947,False
+2021-10-01,HR Manager,HR,Stable,35,4644,False
+2021-11-01,HR Manager,HR,Stable,35,5433,False
+2021-12-01,HR Manager,HR,Stable,35,4064,False
+2022-01-01,HR Manager,HR,Stable,35,5161,False
+2022-02-01,HR Manager,HR,Stable,35,6428,False
+2022-03-01,HR Manager,HR,Stable,35,2956,False
+2022-04-01,HR Manager,HR,Stable,35,3966,False
+2022-05-01,HR Manager,HR,Stable,35,5934,False
+2022-06-01,HR Manager,HR,Stable,35,5169,False
+2022-07-01,HR Manager,HR,Stable,35,4809,False
+2022-08-01,HR Manager,HR,Stable,35,5953,False
+2022-09-01,HR Manager,HR,Stable,35,3211,False
+2022-10-01,HR Manager,HR,Stable,35,4645,False
+2022-11-01,HR Manager,HR,Stable,35,4105,False
+2022-12-01,HR Manager,HR,Stable,35,3864,True
+2023-01-01,HR Manager,HR,Stable,35,5718,True
+2023-02-01,HR Manager,HR,Stable,35,6854,True
+2023-03-01,HR Manager,HR,Stable,35,4037,True
+2023-04-01,HR Manager,HR,Stable,35,6216,True
+2023-05-01,HR Manager,HR,Stable,35,7124,True
+2023-06-01,HR Manager,HR,Stable,35,5753,True
+2023-07-01,HR Manager,HR,Stable,35,6047,True
+2023-08-01,HR Manager,HR,Stable,35,5777,True
+2023-09-01,HR Manager,HR,Stable,35,4137,True
+2023-10-01,HR Manager,HR,Stable,35,4891,True
+2023-11-01,HR Manager,HR,Stable,35,5970,True
+2023-12-01,HR Manager,HR,Stable,35,3661,True
+2024-01-01,HR Manager,HR,Stable,35,5450,True
+2024-02-01,HR Manager,HR,Stable,35,3232,True
+2024-03-01,HR Manager,HR,Stable,35,4858,True
+2024-04-01,HR Manager,HR,Stable,35,4377,True
+2024-05-01,HR Manager,HR,Stable,35,5125,True
+2024-06-01,HR Manager,HR,Stable,35,6221,True
+2024-07-01,HR Manager,HR,Stable,35,3418,True
+2024-08-01,HR Manager,HR,Stable,35,6544,True
+2024-09-01,HR Manager,HR,Stable,35,5398,True
+2024-10-01,HR Manager,HR,Stable,35,3780,True
+2024-11-01,HR Manager,HR,Stable,35,3667,True
+2024-12-01,HR Manager,HR,Stable,35,5035,True
+2021-01-01,Business Analyst,Technology,Stable,50,6347,False
+2021-02-01,Business Analyst,Technology,Stable,50,5877,False
+2021-03-01,Business Analyst,Technology,Stable,50,3712,False
+2021-04-01,Business Analyst,Technology,Stable,50,4491,False
+2021-05-01,Business Analyst,Technology,Stable,50,5029,False
+2021-06-01,Business Analyst,Technology,Stable,50,5481,False
+2021-07-01,Business Analyst,Technology,Stable,50,4214,False
+2021-08-01,Business Analyst,Technology,Stable,50,3317,False
+2021-09-01,Business Analyst,Technology,Stable,50,4941,False
+2021-10-01,Business Analyst,Technology,Stable,50,4282,False
+2021-11-01,Business Analyst,Technology,Stable,50,5852,False
+2021-12-01,Business Analyst,Technology,Stable,50,3045,False
+2022-01-01,Business Analyst,Technology,Stable,50,6110,False
+2022-02-01,Business Analyst,Technology,Stable,50,5102,False
+2022-03-01,Business Analyst,Technology,Stable,50,4426,False
+2022-04-01,Business Analyst,Technology,Stable,50,5882,False
+2022-05-01,Business Analyst,Technology,Stable,50,5861,False
+2022-06-01,Business Analyst,Technology,Stable,50,6442,False
+2022-07-01,Business Analyst,Technology,Stable,50,4892,False
+2022-08-01,Business Analyst,Technology,Stable,50,3140,False
+2022-09-01,Business Analyst,Technology,Stable,50,4771,False
+2022-10-01,Business Analyst,Technology,Stable,50,3983,False
+2022-11-01,Business Analyst,Technology,Stable,50,3152,False
+2022-12-01,Business Analyst,Technology,Stable,50,5056,True
+2023-01-01,Business Analyst,Technology,Stable,50,7224,True
+2023-02-01,Business Analyst,Technology,Stable,50,3913,True
+2023-03-01,Business Analyst,Technology,Stable,50,4295,True
+2023-04-01,Business Analyst,Technology,Stable,50,5537,True
+2023-05-01,Business Analyst,Technology,Stable,50,4333,True
+2023-06-01,Business Analyst,Technology,Stable,50,5523,True
+2023-07-01,Business Analyst,Technology,Stable,50,3430,True
+2023-08-01,Business Analyst,Technology,Stable,50,4292,True
+2023-09-01,Business Analyst,Technology,Stable,50,4659,True
+2023-10-01,Business Analyst,Technology,Stable,50,3462,True
+2023-11-01,Business Analyst,Technology,Stable,50,5944,True
+2023-12-01,Business Analyst,Technology,Stable,50,4646,True
+2024-01-01,Business Analyst,Technology,Stable,50,3994,True
+2024-02-01,Business Analyst,Technology,Stable,50,5503,True
+2024-03-01,Business Analyst,Technology,Stable,50,6933,True
+2024-04-01,Business Analyst,Technology,Stable,50,3735,True
+2024-05-01,Business Analyst,Technology,Stable,50,2823,True
+2024-06-01,Business Analyst,Technology,Stable,50,4313,True
+2024-07-01,Business Analyst,Technology,Stable,50,7052,True
+2024-08-01,Business Analyst,Technology,Stable,50,6566,True
+2024-09-01,Business Analyst,Technology,Stable,50,6436,True
+2024-10-01,Business Analyst,Technology,Stable,50,6376,True
+2024-11-01,Business Analyst,Technology,Stable,50,5381,True
+2024-12-01,Business Analyst,Technology,Stable,50,4097,True
+2021-01-01,AI/ML Engineer,Technology,Growing,8,1789,False
+2021-02-01,AI/ML Engineer,Technology,Growing,8,1734,False
+2021-03-01,AI/ML Engineer,Technology,Growing,8,1201,False
+2021-04-01,AI/ML Engineer,Technology,Growing,8,2266,False
+2021-05-01,AI/ML Engineer,Technology,Growing,8,1414,False
+2021-06-01,AI/ML Engineer,Technology,Growing,8,2096,False
+2021-07-01,AI/ML Engineer,Technology,Growing,8,1982,False
+2021-08-01,AI/ML Engineer,Technology,Growing,8,1921,False
+2021-09-01,AI/ML Engineer,Technology,Growing,8,930,False
+2021-10-01,AI/ML Engineer,Technology,Growing,8,1994,False
+2021-11-01,AI/ML Engineer,Technology,Growing,8,982,False
+2021-12-01,AI/ML Engineer,Technology,Growing,8,1163,False
+2022-01-01,AI/ML Engineer,Technology,Growing,8,838,False
+2022-02-01,AI/ML Engineer,Technology,Growing,8,2172,False
+2022-03-01,AI/ML Engineer,Technology,Growing,8,1720,False
+2022-04-01,AI/ML Engineer,Technology,Growing,8,815,False
+2022-05-01,AI/ML Engineer,Technology,Growing,8,1292,False
+2022-06-01,AI/ML Engineer,Technology,Growing,8,2249,False
+2022-07-01,AI/ML Engineer,Technology,Growing,8,1931,False
+2022-08-01,AI/ML Engineer,Technology,Growing,8,1110,False
+2022-09-01,AI/ML Engineer,Technology,Growing,8,1538,False
+2022-10-01,AI/ML Engineer,Technology,Growing,8,1345,False
+2022-11-01,AI/ML Engineer,Technology,Growing,8,1050,False
+2022-12-01,AI/ML Engineer,Technology,Growing,8,1440,True
+2023-01-01,AI/ML Engineer,Technology,Growing,8,2457,True
+2023-02-01,AI/ML Engineer,Technology,Growing,8,3413,True
+2023-03-01,AI/ML Engineer,Technology,Growing,8,1049,True
+2023-04-01,AI/ML Engineer,Technology,Growing,8,1432,True
+2023-05-01,AI/ML Engineer,Technology,Growing,8,2133,True
+2023-06-01,AI/ML Engineer,Technology,Growing,8,4070,True
+2023-07-01,AI/ML Engineer,Technology,Growing,8,1444,True
+2023-08-01,AI/ML Engineer,Technology,Growing,8,1918,True
+2023-09-01,AI/ML Engineer,Technology,Growing,8,4777,True
+2023-10-01,AI/ML Engineer,Technology,Growing,8,1996,True
+2023-11-01,AI/ML Engineer,Technology,Growing,8,1679,True
+2023-12-01,AI/ML Engineer,Technology,Growing,8,2190,True
+2024-01-01,AI/ML Engineer,Technology,Growing,8,5864,True
+2024-02-01,AI/ML Engineer,Technology,Growing,8,3716,True
+2024-03-01,AI/ML Engineer,Technology,Growing,8,7295,True
+2024-04-01,AI/ML Engineer,Technology,Growing,8,4508,True
+2024-05-01,AI/ML Engineer,Technology,Growing,8,4718,True
+2024-06-01,AI/ML Engineer,Technology,Growing,8,6212,True
+2024-07-01,AI/ML Engineer,Technology,Growing,8,5858,True
+2024-08-01,AI/ML Engineer,Technology,Growing,8,4713,True
+2024-09-01,AI/ML Engineer,Technology,Growing,8,7438,True
+2024-10-01,AI/ML Engineer,Technology,Growing,8,7378,True
+2024-11-01,AI/ML Engineer,Technology,Growing,8,3806,True
+2024-12-01,AI/ML Engineer,Technology,Growing,8,6499,True
+2021-01-01,Prompt Engineer,Technology,Growing,5,2711,False
+2021-02-01,Prompt Engineer,Technology,Growing,5,2596,False
+2021-03-01,Prompt Engineer,Technology,Growing,5,853,False
+2021-04-01,Prompt Engineer,Technology,Growing,5,1526,False
+2021-05-01,Prompt Engineer,Technology,Growing,5,2344,False
+2021-06-01,Prompt Engineer,Technology,Growing,5,1843,False
+2021-07-01,Prompt Engineer,Technology,Growing,5,2713,False
+2021-08-01,Prompt Engineer,Technology,Growing,5,2576,False
+2021-09-01,Prompt Engineer,Technology,Growing,5,2396,False
+2021-10-01,Prompt Engineer,Technology,Growing,5,2714,False
+2021-11-01,Prompt Engineer,Technology,Growing,5,1649,False
+2021-12-01,Prompt Engineer,Technology,Growing,5,2909,False
+2022-01-01,Prompt Engineer,Technology,Growing,5,802,False
+2022-02-01,Prompt Engineer,Technology,Growing,5,959,False
+2022-03-01,Prompt Engineer,Technology,Growing,5,1580,False
+2022-04-01,Prompt Engineer,Technology,Growing,5,1692,False
+2022-05-01,Prompt Engineer,Technology,Growing,5,2830,False
+2022-06-01,Prompt Engineer,Technology,Growing,5,1379,False
+2022-07-01,Prompt Engineer,Technology,Growing,5,2733,False
+2022-08-01,Prompt Engineer,Technology,Growing,5,2180,False
+2022-09-01,Prompt Engineer,Technology,Growing,5,2090,False
+2022-10-01,Prompt Engineer,Technology,Growing,5,2440,False
+2022-11-01,Prompt Engineer,Technology,Growing,5,1751,False
+2022-12-01,Prompt Engineer,Technology,Growing,5,1776,True
+2023-01-01,Prompt Engineer,Technology,Growing,5,2373,True
+2023-02-01,Prompt Engineer,Technology,Growing,5,2151,True
+2023-03-01,Prompt Engineer,Technology,Growing,5,2824,True
+2023-04-01,Prompt Engineer,Technology,Growing,5,2522,True
+2023-05-01,Prompt Engineer,Technology,Growing,5,2244,True
+2023-06-01,Prompt Engineer,Technology,Growing,5,1118,True
+2023-07-01,Prompt Engineer,Technology,Growing,5,3002,True
+2023-08-01,Prompt Engineer,Technology,Growing,5,2218,True
+2023-09-01,Prompt Engineer,Technology,Growing,5,4428,True
+2023-10-01,Prompt Engineer,Technology,Growing,5,3440,True
+2023-11-01,Prompt Engineer,Technology,Growing,5,4013,True
+2023-12-01,Prompt Engineer,Technology,Growing,5,6424,True
+2024-01-01,Prompt Engineer,Technology,Growing,5,5298,True
+2024-02-01,Prompt Engineer,Technology,Growing,5,6630,True
+2024-03-01,Prompt Engineer,Technology,Growing,5,6509,True
+2024-04-01,Prompt Engineer,Technology,Growing,5,2762,True
+2024-05-01,Prompt Engineer,Technology,Growing,5,8579,True
+2024-06-01,Prompt Engineer,Technology,Growing,5,6862,True
+2024-07-01,Prompt Engineer,Technology,Growing,5,7941,True
+2024-08-01,Prompt Engineer,Technology,Growing,5,3326,True
+2024-09-01,Prompt Engineer,Technology,Growing,5,4678,True
+2024-10-01,Prompt Engineer,Technology,Growing,5,5322,True
+2024-11-01,Prompt Engineer,Technology,Growing,5,7635,True
+2024-12-01,Prompt Engineer,Technology,Growing,5,8829,True
+2021-01-01,Cybersecurity Analyst,Technology,Growing,15,1388,False
+2021-02-01,Cybersecurity Analyst,Technology,Growing,15,2812,False
+2021-03-01,Cybersecurity Analyst,Technology,Growing,15,2347,False
+2021-04-01,Cybersecurity Analyst,Technology,Growing,15,1094,False
+2021-05-01,Cybersecurity Analyst,Technology,Growing,15,2785,False
+2021-06-01,Cybersecurity Analyst,Technology,Growing,15,2047,False
+2021-07-01,Cybersecurity Analyst,Technology,Growing,15,2348,False
+2021-08-01,Cybersecurity Analyst,Technology,Growing,15,2490,False
+2021-09-01,Cybersecurity Analyst,Technology,Growing,15,1936,False
+2021-10-01,Cybersecurity Analyst,Technology,Growing,15,2056,False
+2021-11-01,Cybersecurity Analyst,Technology,Growing,15,2864,False
+2021-12-01,Cybersecurity Analyst,Technology,Growing,15,1159,False
+2022-01-01,Cybersecurity Analyst,Technology,Growing,15,1499,False
+2022-02-01,Cybersecurity Analyst,Technology,Growing,15,1247,False
+2022-03-01,Cybersecurity Analyst,Technology,Growing,15,1474,False
+2022-04-01,Cybersecurity Analyst,Technology,Growing,15,1807,False
+2022-05-01,Cybersecurity Analyst,Technology,Growing,15,2149,False
+2022-06-01,Cybersecurity Analyst,Technology,Growing,15,1385,False
+2022-07-01,Cybersecurity Analyst,Technology,Growing,15,2056,False
+2022-08-01,Cybersecurity Analyst,Technology,Growing,15,2047,False
+2022-09-01,Cybersecurity Analyst,Technology,Growing,15,1793,False
+2022-10-01,Cybersecurity Analyst,Technology,Growing,15,2235,False
+2022-11-01,Cybersecurity Analyst,Technology,Growing,15,1371,False
+2022-12-01,Cybersecurity Analyst,Technology,Growing,15,2169,True
+2023-01-01,Cybersecurity Analyst,Technology,Growing,15,1261,True
+2023-02-01,Cybersecurity Analyst,Technology,Growing,15,3215,True
+2023-03-01,Cybersecurity Analyst,Technology,Growing,15,1676,True
+2023-04-01,Cybersecurity Analyst,Technology,Growing,15,2276,True
+2023-05-01,Cybersecurity Analyst,Technology,Growing,15,2171,True
+2023-06-01,Cybersecurity Analyst,Technology,Growing,15,1621,True
+2023-07-01,Cybersecurity Analyst,Technology,Growing,15,2355,True
+2023-08-01,Cybersecurity Analyst,Technology,Growing,15,2559,True
+2023-09-01,Cybersecurity Analyst,Technology,Growing,15,3541,True
+2023-10-01,Cybersecurity Analyst,Technology,Growing,15,2935,True
+2023-11-01,Cybersecurity Analyst,Technology,Growing,15,5979,True
+2023-12-01,Cybersecurity Analyst,Technology,Growing,15,2424,True
+2024-01-01,Cybersecurity Analyst,Technology,Growing,15,4769,True
+2024-02-01,Cybersecurity Analyst,Technology,Growing,15,2920,True
+2024-03-01,Cybersecurity Analyst,Technology,Growing,15,2021,True
+2024-04-01,Cybersecurity Analyst,Technology,Growing,15,4498,True
+2024-05-01,Cybersecurity Analyst,Technology,Growing,15,7051,True
+2024-06-01,Cybersecurity Analyst,Technology,Growing,15,7337,True
+2024-07-01,Cybersecurity Analyst,Technology,Growing,15,5985,True
+2024-08-01,Cybersecurity Analyst,Technology,Growing,15,5527,True
+2024-09-01,Cybersecurity Analyst,Technology,Growing,15,7980,True
+2024-10-01,Cybersecurity Analyst,Technology,Growing,15,7604,True
+2024-11-01,Cybersecurity Analyst,Technology,Growing,15,5723,True
+2024-12-01,Cybersecurity Analyst,Technology,Growing,15,10446,True
+2021-01-01,AI Ethics Consultant,Technology,Growing,6,1592,False
+2021-02-01,AI Ethics Consultant,Technology,Growing,6,1591,False
+2021-03-01,AI Ethics Consultant,Technology,Growing,6,2609,False
+2021-04-01,AI Ethics Consultant,Technology,Growing,6,2094,False
+2021-05-01,AI Ethics Consultant,Technology,Growing,6,2407,False
+2021-06-01,AI Ethics Consultant,Technology,Growing,6,1883,False
+2021-07-01,AI Ethics Consultant,Technology,Growing,6,1784,False
+2021-08-01,AI Ethics Consultant,Technology,Growing,6,2480,False
+2021-09-01,AI Ethics Consultant,Technology,Growing,6,1319,False
+2021-10-01,AI Ethics Consultant,Technology,Growing,6,1390,False
+2021-11-01,AI Ethics Consultant,Technology,Growing,6,1850,False
+2021-12-01,AI Ethics Consultant,Technology,Growing,6,2509,False
+2022-01-01,AI Ethics Consultant,Technology,Growing,6,2835,False
+2022-02-01,AI Ethics Consultant,Technology,Growing,6,1148,False
+2022-03-01,AI Ethics Consultant,Technology,Growing,6,1759,False
+2022-04-01,AI Ethics Consultant,Technology,Growing,6,2763,False
+2022-05-01,AI Ethics Consultant,Technology,Growing,6,1492,False
+2022-06-01,AI Ethics Consultant,Technology,Growing,6,2359,False
+2022-07-01,AI Ethics Consultant,Technology,Growing,6,1177,False
+2022-08-01,AI Ethics Consultant,Technology,Growing,6,1326,False
+2022-09-01,AI Ethics Consultant,Technology,Growing,6,2059,False
+2022-10-01,AI Ethics Consultant,Technology,Growing,6,2675,False
+2022-11-01,AI Ethics Consultant,Technology,Growing,6,2563,False
+2022-12-01,AI Ethics Consultant,Technology,Growing,6,1225,True
+2023-01-01,AI Ethics Consultant,Technology,Growing,6,1768,True
+2023-02-01,AI Ethics Consultant,Technology,Growing,6,1951,True
+2023-03-01,AI Ethics Consultant,Technology,Growing,6,2539,True
+2023-04-01,AI Ethics Consultant,Technology,Growing,6,2356,True
+2023-05-01,AI Ethics Consultant,Technology,Growing,6,1155,True
+2023-06-01,AI Ethics Consultant,Technology,Growing,6,3887,True
+2023-07-01,AI Ethics Consultant,Technology,Growing,6,3666,True
+2023-08-01,AI Ethics Consultant,Technology,Growing,6,1461,True
+2023-09-01,AI Ethics Consultant,Technology,Growing,6,3809,True
+2023-10-01,AI Ethics Consultant,Technology,Growing,6,5433,True
+2023-11-01,AI Ethics Consultant,Technology,Growing,6,4431,True
+2023-12-01,AI Ethics Consultant,Technology,Growing,6,3518,True
+2024-01-01,AI Ethics Consultant,Technology,Growing,6,4706,True
+2024-02-01,AI Ethics Consultant,Technology,Growing,6,4959,True
+2024-03-01,AI Ethics Consultant,Technology,Growing,6,3866,True
+2024-04-01,AI Ethics Consultant,Technology,Growing,6,2534,True
+2024-05-01,AI Ethics Consultant,Technology,Growing,6,2174,True
+2024-06-01,AI Ethics Consultant,Technology,Growing,6,7067,True
+2024-07-01,AI Ethics Consultant,Technology,Growing,6,8658,True
+2024-08-01,AI Ethics Consultant,Technology,Growing,6,2980,True
+2024-09-01,AI Ethics Consultant,Technology,Growing,6,2971,True
+2024-10-01,AI Ethics Consultant,Technology,Growing,6,6324,True
+2024-11-01,AI Ethics Consultant,Technology,Growing,6,10631,True
+2024-12-01,AI Ethics Consultant,Technology,Growing,6,12353,True
+2021-01-01,Mental Health Counselor,Healthcare,Growing,10,2856,False
+2021-02-01,Mental Health Counselor,Healthcare,Growing,10,2239,False
+2021-03-01,Mental Health Counselor,Healthcare,Growing,10,1352,False
+2021-04-01,Mental Health Counselor,Healthcare,Growing,10,1515,False
+2021-05-01,Mental Health Counselor,Healthcare,Growing,10,2087,False
+2021-06-01,Mental Health Counselor,Healthcare,Growing,10,2513,False
+2021-07-01,Mental Health Counselor,Healthcare,Growing,10,2683,False
+2021-08-01,Mental Health Counselor,Healthcare,Growing,10,1907,False
+2021-09-01,Mental Health Counselor,Healthcare,Growing,10,2141,False
+2021-10-01,Mental Health Counselor,Healthcare,Growing,10,910,False
+2021-11-01,Mental Health Counselor,Healthcare,Growing,10,1050,False
+2021-12-01,Mental Health Counselor,Healthcare,Growing,10,2854,False
+2022-01-01,Mental Health Counselor,Healthcare,Growing,10,1258,False
+2022-02-01,Mental Health Counselor,Healthcare,Growing,10,1907,False
+2022-03-01,Mental Health Counselor,Healthcare,Growing,10,1007,False
+2022-04-01,Mental Health Counselor,Healthcare,Growing,10,1699,False
+2022-05-01,Mental Health Counselor,Healthcare,Growing,10,821,False
+2022-06-01,Mental Health Counselor,Healthcare,Growing,10,1209,False
+2022-07-01,Mental Health Counselor,Healthcare,Growing,10,1694,False
+2022-08-01,Mental Health Counselor,Healthcare,Growing,10,1314,False
+2022-09-01,Mental Health Counselor,Healthcare,Growing,10,1608,False
+2022-10-01,Mental Health Counselor,Healthcare,Growing,10,1673,False
+2022-11-01,Mental Health Counselor,Healthcare,Growing,10,813,False
+2022-12-01,Mental Health Counselor,Healthcare,Growing,10,1865,True
+2023-01-01,Mental Health Counselor,Healthcare,Growing,10,3222,True
+2023-02-01,Mental Health Counselor,Healthcare,Growing,10,2888,True
+2023-03-01,Mental Health Counselor,Healthcare,Growing,10,3391,True
+2023-04-01,Mental Health Counselor,Healthcare,Growing,10,1879,True
+2023-05-01,Mental Health Counselor,Healthcare,Growing,10,3975,True
+2023-06-01,Mental Health Counselor,Healthcare,Growing,10,1887,True
+2023-07-01,Mental Health Counselor,Healthcare,Growing,10,4414,True
+2023-08-01,Mental Health Counselor,Healthcare,Growing,10,2234,True
+2023-09-01,Mental Health Counselor,Healthcare,Growing,10,2090,True
+2023-10-01,Mental Health Counselor,Healthcare,Growing,10,4437,True
+2023-11-01,Mental Health Counselor,Healthcare,Growing,10,2119,True
+2023-12-01,Mental Health Counselor,Healthcare,Growing,10,5199,True
+2024-01-01,Mental Health Counselor,Healthcare,Growing,10,3597,True
+2024-02-01,Mental Health Counselor,Healthcare,Growing,10,6074,True
+2024-03-01,Mental Health Counselor,Healthcare,Growing,10,4558,True
+2024-04-01,Mental Health Counselor,Healthcare,Growing,10,3529,True
+2024-05-01,Mental Health Counselor,Healthcare,Growing,10,4204,True
+2024-06-01,Mental Health Counselor,Healthcare,Growing,10,7194,True
+2024-07-01,Mental Health Counselor,Healthcare,Growing,10,6611,True
+2024-08-01,Mental Health Counselor,Healthcare,Growing,10,7679,True
+2024-09-01,Mental Health Counselor,Healthcare,Growing,10,8154,True
+2024-10-01,Mental Health Counselor,Healthcare,Growing,10,3731,True
+2024-11-01,Mental Health Counselor,Healthcare,Growing,10,7945,True
+2024-12-01,Mental Health Counselor,Healthcare,Growing,10,5410,True
+2021-01-01,Nurse / Healthcare,Healthcare,Growing,12,1329,False
+2021-02-01,Nurse / Healthcare,Healthcare,Growing,12,2868,False
+2021-03-01,Nurse / Healthcare,Healthcare,Growing,12,1593,False
+2021-04-01,Nurse / Healthcare,Healthcare,Growing,12,2947,False
+2021-05-01,Nurse / Healthcare,Healthcare,Growing,12,1277,False
+2021-06-01,Nurse / Healthcare,Healthcare,Growing,12,2422,False
+2021-07-01,Nurse / Healthcare,Healthcare,Growing,12,1739,False
+2021-08-01,Nurse / Healthcare,Healthcare,Growing,12,1325,False
+2021-09-01,Nurse / Healthcare,Healthcare,Growing,12,801,False
+2021-10-01,Nurse / Healthcare,Healthcare,Growing,12,1174,False
+2021-11-01,Nurse / Healthcare,Healthcare,Growing,12,1352,False
+2021-12-01,Nurse / Healthcare,Healthcare,Growing,12,2325,False
+2022-01-01,Nurse / Healthcare,Healthcare,Growing,12,2651,False
+2022-02-01,Nurse / Healthcare,Healthcare,Growing,12,1180,False
+2022-03-01,Nurse / Healthcare,Healthcare,Growing,12,2446,False
+2022-04-01,Nurse / Healthcare,Healthcare,Growing,12,813,False
+2022-05-01,Nurse / Healthcare,Healthcare,Growing,12,1303,False
+2022-06-01,Nurse / Healthcare,Healthcare,Growing,12,2808,False
+2022-07-01,Nurse / Healthcare,Healthcare,Growing,12,929,False
+2022-08-01,Nurse / Healthcare,Healthcare,Growing,12,1637,False
+2022-09-01,Nurse / Healthcare,Healthcare,Growing,12,2840,False
+2022-10-01,Nurse / Healthcare,Healthcare,Growing,12,827,False
+2022-11-01,Nurse / Healthcare,Healthcare,Growing,12,2913,False
+2022-12-01,Nurse / Healthcare,Healthcare,Growing,12,1810,True
+2023-01-01,Nurse / Healthcare,Healthcare,Growing,12,2566,True
+2023-02-01,Nurse / Healthcare,Healthcare,Growing,12,1157,True
+2023-03-01,Nurse / Healthcare,Healthcare,Growing,12,1567,True
+2023-04-01,Nurse / Healthcare,Healthcare,Growing,12,3482,True
+2023-05-01,Nurse / Healthcare,Healthcare,Growing,12,2033,True
+2023-06-01,Nurse / Healthcare,Healthcare,Growing,12,3972,True
+2023-07-01,Nurse / Healthcare,Healthcare,Growing,12,4173,True
+2023-08-01,Nurse / Healthcare,Healthcare,Growing,12,2117,True
+2023-09-01,Nurse / Healthcare,Healthcare,Growing,12,3163,True
+2023-10-01,Nurse / Healthcare,Healthcare,Growing,12,4765,True
+2023-11-01,Nurse / Healthcare,Healthcare,Growing,12,5002,True
+2023-12-01,Nurse / Healthcare,Healthcare,Growing,12,4796,True
+2024-01-01,Nurse / Healthcare,Healthcare,Growing,12,3055,True
+2024-02-01,Nurse / Healthcare,Healthcare,Growing,12,5850,True
+2024-03-01,Nurse / Healthcare,Healthcare,Growing,12,4268,True
+2024-04-01,Nurse / Healthcare,Healthcare,Growing,12,4178,True
+2024-05-01,Nurse / Healthcare,Healthcare,Growing,12,7459,True
+2024-06-01,Nurse / Healthcare,Healthcare,Growing,12,5134,True
+2024-07-01,Nurse / Healthcare,Healthcare,Growing,12,5581,True
+2024-08-01,Nurse / Healthcare,Healthcare,Growing,12,5388,True
+2024-09-01,Nurse / Healthcare,Healthcare,Growing,12,7241,True
+2024-10-01,Nurse / Healthcare,Healthcare,Growing,12,3694,True
+2024-11-01,Nurse / Healthcare,Healthcare,Growing,12,7817,True
+2024-12-01,Nurse / Healthcare,Healthcare,Growing,12,7234,True
+2021-01-01,Electrician / Trades,Skilled Trades,Growing,18,2998,False
+2021-02-01,Electrician / Trades,Skilled Trades,Growing,18,2461,False
+2021-03-01,Electrician / Trades,Skilled Trades,Growing,18,1107,False
+2021-04-01,Electrician / Trades,Skilled Trades,Growing,18,2159,False
+2021-05-01,Electrician / Trades,Skilled Trades,Growing,18,2769,False
+2021-06-01,Electrician / Trades,Skilled Trades,Growing,18,1691,False
+2021-07-01,Electrician / Trades,Skilled Trades,Growing,18,1174,False
+2021-08-01,Electrician / Trades,Skilled Trades,Growing,18,2833,False
+2021-09-01,Electrician / Trades,Skilled Trades,Growing,18,2164,False
+2021-10-01,Electrician / Trades,Skilled Trades,Growing,18,928,False
+2021-11-01,Electrician / Trades,Skilled Trades,Growing,18,1814,False
+2021-12-01,Electrician / Trades,Skilled Trades,Growing,18,2599,False
+2022-01-01,Electrician / Trades,Skilled Trades,Growing,18,2181,False
+2022-02-01,Electrician / Trades,Skilled Trades,Growing,18,1316,False
+2022-03-01,Electrician / Trades,Skilled Trades,Growing,18,2318,False
+2022-04-01,Electrician / Trades,Skilled Trades,Growing,18,885,False
+2022-05-01,Electrician / Trades,Skilled Trades,Growing,18,1998,False
+2022-06-01,Electrician / Trades,Skilled Trades,Growing,18,1942,False
+2022-07-01,Electrician / Trades,Skilled Trades,Growing,18,2793,False
+2022-08-01,Electrician / Trades,Skilled Trades,Growing,18,2961,False
+2022-09-01,Electrician / Trades,Skilled Trades,Growing,18,1102,False
+2022-10-01,Electrician / Trades,Skilled Trades,Growing,18,1387,False
+2022-11-01,Electrician / Trades,Skilled Trades,Growing,18,1786,False
+2022-12-01,Electrician / Trades,Skilled Trades,Growing,18,2851,True
+2023-01-01,Electrician / Trades,Skilled Trades,Growing,18,3079,True
+2023-02-01,Electrician / Trades,Skilled Trades,Growing,18,2461,True
+2023-03-01,Electrician / Trades,Skilled Trades,Growing,18,2625,True
+2023-04-01,Electrician / Trades,Skilled Trades,Growing,18,2341,True
+2023-05-01,Electrician / Trades,Skilled Trades,Growing,18,2049,True
+2023-06-01,Electrician / Trades,Skilled Trades,Growing,18,2953,True
+2023-07-01,Electrician / Trades,Skilled Trades,Growing,18,1754,True
+2023-08-01,Electrician / Trades,Skilled Trades,Growing,18,2271,True
+2023-09-01,Electrician / Trades,Skilled Trades,Growing,18,1484,True
+2023-10-01,Electrician / Trades,Skilled Trades,Growing,18,3082,True
+2023-11-01,Electrician / Trades,Skilled Trades,Growing,18,4470,True
+2023-12-01,Electrician / Trades,Skilled Trades,Growing,18,4147,True
+2024-01-01,Electrician / Trades,Skilled Trades,Growing,18,2357,True
+2024-02-01,Electrician / Trades,Skilled Trades,Growing,18,3465,True
+2024-03-01,Electrician / Trades,Skilled Trades,Growing,18,5629,True
+2024-04-01,Electrician / Trades,Skilled Trades,Growing,18,3780,True
+2024-05-01,Electrician / Trades,Skilled Trades,Growing,18,6573,True
+2024-06-01,Electrician / Trades,Skilled Trades,Growing,18,4982,True
+2024-07-01,Electrician / Trades,Skilled Trades,Growing,18,5580,True
+2024-08-01,Electrician / Trades,Skilled Trades,Growing,18,7253,True
+2024-09-01,Electrician / Trades,Skilled Trades,Growing,18,6090,True
+2024-10-01,Electrician / Trades,Skilled Trades,Growing,18,6877,True
+2024-11-01,Electrician / Trades,Skilled Trades,Growing,18,10043,True
+2024-12-01,Electrician / Trades,Skilled Trades,Growing,18,7140,True
+2021-01-01,Data Scientist,Technology,Growing,20,1690,False
+2021-02-01,Data Scientist,Technology,Growing,20,1804,False
+2021-03-01,Data Scientist,Technology,Growing,20,820,False
+2021-04-01,Data Scientist,Technology,Growing,20,1206,False
+2021-05-01,Data Scientist,Technology,Growing,20,1814,False
+2021-06-01,Data Scientist,Technology,Growing,20,1135,False
+2021-07-01,Data Scientist,Technology,Growing,20,2638,False
+2021-08-01,Data Scientist,Technology,Growing,20,1947,False
+2021-09-01,Data Scientist,Technology,Growing,20,2627,False
+2021-10-01,Data Scientist,Technology,Growing,20,1514,False
+2021-11-01,Data Scientist,Technology,Growing,20,850,False
+2021-12-01,Data Scientist,Technology,Growing,20,1123,False
+2022-01-01,Data Scientist,Technology,Growing,20,1588,False
+2022-02-01,Data Scientist,Technology,Growing,20,940,False
+2022-03-01,Data Scientist,Technology,Growing,20,1269,False
+2022-04-01,Data Scientist,Technology,Growing,20,1586,False
+2022-05-01,Data Scientist,Technology,Growing,20,2625,False
+2022-06-01,Data Scientist,Technology,Growing,20,2157,False
+2022-07-01,Data Scientist,Technology,Growing,20,2716,False
+2022-08-01,Data Scientist,Technology,Growing,20,1763,False
+2022-09-01,Data Scientist,Technology,Growing,20,1172,False
+2022-10-01,Data Scientist,Technology,Growing,20,2492,False
+2022-11-01,Data Scientist,Technology,Growing,20,1979,False
+2022-12-01,Data Scientist,Technology,Growing,20,2359,True
+2023-01-01,Data Scientist,Technology,Growing,20,2501,True
+2023-02-01,Data Scientist,Technology,Growing,20,850,True
+2023-03-01,Data Scientist,Technology,Growing,20,3180,True
+2023-04-01,Data Scientist,Technology,Growing,20,2748,True
+2023-05-01,Data Scientist,Technology,Growing,20,2506,True
+2023-06-01,Data Scientist,Technology,Growing,20,1661,True
+2023-07-01,Data Scientist,Technology,Growing,20,1232,True
+2023-08-01,Data Scientist,Technology,Growing,20,4454,True
+2023-09-01,Data Scientist,Technology,Growing,20,3001,True
+2023-10-01,Data Scientist,Technology,Growing,20,3548,True
+2023-11-01,Data Scientist,Technology,Growing,20,5810,True
+2023-12-01,Data Scientist,Technology,Growing,20,4615,True
+2024-01-01,Data Scientist,Technology,Growing,20,2914,True
+2024-02-01,Data Scientist,Technology,Growing,20,3945,True
+2024-03-01,Data Scientist,Technology,Growing,20,6469,True
+2024-04-01,Data Scientist,Technology,Growing,20,7350,True
+2024-05-01,Data Scientist,Technology,Growing,20,4765,True
+2024-06-01,Data Scientist,Technology,Growing,20,2558,True
+2024-07-01,Data Scientist,Technology,Growing,20,3042,True
+2024-08-01,Data Scientist,Technology,Growing,20,7405,True
+2024-09-01,Data Scientist,Technology,Growing,20,8565,True
+2024-10-01,Data Scientist,Technology,Growing,20,7335,True
+2024-11-01,Data Scientist,Technology,Growing,20,4942,True
+2024-12-01,Data Scientist,Technology,Growing,20,6725,True
+2021-01-01,UX Researcher,Technology,Growing,25,2346,False
+2021-02-01,UX Researcher,Technology,Growing,25,1449,False
+2021-03-01,UX Researcher,Technology,Growing,25,1768,False
+2021-04-01,UX Researcher,Technology,Growing,25,1900,False
+2021-05-01,UX Researcher,Technology,Growing,25,1240,False
+2021-06-01,UX Researcher,Technology,Growing,25,1720,False
+2021-07-01,UX Researcher,Technology,Growing,25,1569,False
+2021-08-01,UX Researcher,Technology,Growing,25,2143,False
+2021-09-01,UX Researcher,Technology,Growing,25,2626,False
+2021-10-01,UX Researcher,Technology,Growing,25,1062,False
+2021-11-01,UX Researcher,Technology,Growing,25,2377,False
+2021-12-01,UX Researcher,Technology,Growing,25,1798,False
+2022-01-01,UX Researcher,Technology,Growing,25,1499,False
+2022-02-01,UX Researcher,Technology,Growing,25,2403,False
+2022-03-01,UX Researcher,Technology,Growing,25,2041,False
+2022-04-01,UX Researcher,Technology,Growing,25,1925,False
+2022-05-01,UX Researcher,Technology,Growing,25,1990,False
+2022-06-01,UX Researcher,Technology,Growing,25,1805,False
+2022-07-01,UX Researcher,Technology,Growing,25,835,False
+2022-08-01,UX Researcher,Technology,Growing,25,1543,False
+2022-09-01,UX Researcher,Technology,Growing,25,2564,False
+2022-10-01,UX Researcher,Technology,Growing,25,1152,False
+2022-11-01,UX Researcher,Technology,Growing,25,2722,False
+2022-12-01,UX Researcher,Technology,Growing,25,835,True
+2023-01-01,UX Researcher,Technology,Growing,25,2768,True
+2023-02-01,UX Researcher,Technology,Growing,25,1669,True
+2023-03-01,UX Researcher,Technology,Growing,25,2240,True
+2023-04-01,UX Researcher,Technology,Growing,25,1222,True
+2023-05-01,UX Researcher,Technology,Growing,25,3515,True
+2023-06-01,UX Researcher,Technology,Growing,25,1166,True
+2023-07-01,UX Researcher,Technology,Growing,25,3284,True
+2023-08-01,UX Researcher,Technology,Growing,25,3623,True
+2023-09-01,UX Researcher,Technology,Growing,25,3843,True
+2023-10-01,UX Researcher,Technology,Growing,25,2655,True
+2023-11-01,UX Researcher,Technology,Growing,25,5228,True
+2023-12-01,UX Researcher,Technology,Growing,25,3365,True
+2024-01-01,UX Researcher,Technology,Growing,25,3290,True
+2024-02-01,UX Researcher,Technology,Growing,25,3134,True
+2024-03-01,UX Researcher,Technology,Growing,25,5773,True
+2024-04-01,UX Researcher,Technology,Growing,25,3245,True
+2024-05-01,UX Researcher,Technology,Growing,25,4302,True
+2024-06-01,UX Researcher,Technology,Growing,25,5968,True
+2024-07-01,UX Researcher,Technology,Growing,25,3299,True
+2024-08-01,UX Researcher,Technology,Growing,25,4271,True
+2024-09-01,UX Researcher,Technology,Growing,25,6920,True
+2024-10-01,UX Researcher,Technology,Growing,25,8790,True
+2024-11-01,UX Researcher,Technology,Growing,25,4569,True
+2024-12-01,UX Researcher,Technology,Growing,25,9443,True
+2021-01-01,AI Trainer,Technology,Growing,9,2810,False
+2021-02-01,AI Trainer,Technology,Growing,9,2666,False
+2021-03-01,AI Trainer,Technology,Growing,9,1634,False
+2021-04-01,AI Trainer,Technology,Growing,9,2003,False
+2021-05-01,AI Trainer,Technology,Growing,9,2525,False
+2021-06-01,AI Trainer,Technology,Growing,9,2489,False
+2021-07-01,AI Trainer,Technology,Growing,9,1110,False
+2021-08-01,AI Trainer,Technology,Growing,9,1061,False
+2021-09-01,AI Trainer,Technology,Growing,9,2242,False
+2021-10-01,AI Trainer,Technology,Growing,9,1205,False
+2021-11-01,AI Trainer,Technology,Growing,9,2990,False
+2021-12-01,AI Trainer,Technology,Growing,9,1141,False
+2022-01-01,AI Trainer,Technology,Growing,9,2139,False
+2022-02-01,AI Trainer,Technology,Growing,9,1043,False
+2022-03-01,AI Trainer,Technology,Growing,9,1289,False
+2022-04-01,AI Trainer,Technology,Growing,9,811,False
+2022-05-01,AI Trainer,Technology,Growing,9,1360,False
+2022-06-01,AI Trainer,Technology,Growing,9,841,False
+2022-07-01,AI Trainer,Technology,Growing,9,1393,False
+2022-08-01,AI Trainer,Technology,Growing,9,2252,False
+2022-09-01,AI Trainer,Technology,Growing,9,2626,False
+2022-10-01,AI Trainer,Technology,Growing,9,2493,False
+2022-11-01,AI Trainer,Technology,Growing,9,933,False
+2022-12-01,AI Trainer,Technology,Growing,9,1880,True
+2023-01-01,AI Trainer,Technology,Growing,9,1240,True
+2023-02-01,AI Trainer,Technology,Growing,9,974,True
+2023-03-01,AI Trainer,Technology,Growing,9,3164,True
+2023-04-01,AI Trainer,Technology,Growing,9,1448,True
+2023-05-01,AI Trainer,Technology,Growing,9,2119,True
+2023-06-01,AI Trainer,Technology,Growing,9,3299,True
+2023-07-01,AI Trainer,Technology,Growing,9,3577,True
+2023-08-01,AI Trainer,Technology,Growing,9,2787,True
+2023-09-01,AI Trainer,Technology,Growing,9,5026,True
+2023-10-01,AI Trainer,Technology,Growing,9,4293,True
+2023-11-01,AI Trainer,Technology,Growing,9,3053,True
+2023-12-01,AI Trainer,Technology,Growing,9,4347,True
+2024-01-01,AI Trainer,Technology,Growing,9,1945,True
+2024-02-01,AI Trainer,Technology,Growing,9,3038,True
+2024-03-01,AI Trainer,Technology,Growing,9,5628,True
+2024-04-01,AI Trainer,Technology,Growing,9,2658,True
+2024-05-01,AI Trainer,Technology,Growing,9,2332,True
+2024-06-01,AI Trainer,Technology,Growing,9,5200,True
+2024-07-01,AI Trainer,Technology,Growing,9,7556,True
+2024-08-01,AI Trainer,Technology,Growing,9,4604,True
+2024-09-01,AI Trainer,Technology,Growing,9,4524,True
+2024-10-01,AI Trainer,Technology,Growing,9,6441,True
+2024-11-01,AI Trainer,Technology,Growing,9,6380,True
+2024-12-01,AI Trainer,Technology,Growing,9,6987,True

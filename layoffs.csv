@@ -1,0 +1,139 @@
+date,company,industry,laid_off,reason,after_chatgpt
+2022-01-01,Microsoft,Technology,389,Pre-ChatGPT restructuring,False
+2022-01-01,Meta,Technology,1717,Pre-ChatGPT restructuring,False
+2022-01-01,Stripe,Fintech,1082,Pre-ChatGPT restructuring,False
+2022-01-01,Spotify,Technology,462,Pre-ChatGPT restructuring,False
+2022-01-01,Spotify,Technology,1303,Pre-ChatGPT restructuring,False
+2022-02-01,Twitter/X,Technology,963,Pre-ChatGPT restructuring,False
+2022-02-01,Microsoft,Technology,808,Pre-ChatGPT restructuring,False
+2022-02-01,Zillow,PropTech,1483,Pre-ChatGPT restructuring,False
+2022-02-01,Amazon,Technology,1995,Pre-ChatGPT restructuring,False
+2022-02-01,Peloton,Fitness,1838,Pre-ChatGPT restructuring,False
+2022-03-01,Vice Media,Media,984,Pre-ChatGPT restructuring,False
+2022-03-01,Google,Technology,300,Pre-ChatGPT restructuring,False
+2022-03-01,Meta,Technology,1582,Pre-ChatGPT restructuring,False
+2022-03-01,Amazon,Technology,1603,Pre-ChatGPT restructuring,False
+2022-03-01,Netflix,Technology,1019,Pre-ChatGPT restructuring,False
+2022-04-01,Spotify,Technology,1019,Pre-ChatGPT restructuring,False
+2022-04-01,Shopify,E-commerce,619,Pre-ChatGPT restructuring,False
+2022-05-01,Duolingo,EdTech,621,Pre-ChatGPT restructuring,False
+2022-05-01,Meta,Technology,1454,Pre-ChatGPT restructuring,False
+2022-05-01,Zillow,PropTech,1913,Pre-ChatGPT restructuring,False
+2022-05-01,Netflix,Technology,1286,Pre-ChatGPT restructuring,False
+2022-05-01,Zillow,PropTech,1708,Pre-ChatGPT restructuring,False
+2022-06-01,Vice Media,Media,1926,Pre-ChatGPT restructuring,False
+2022-06-01,Spotify,Technology,1797,Pre-ChatGPT restructuring,False
+2022-06-01,CNN Digital,Media,967,Pre-ChatGPT restructuring,False
+2022-06-01,Peloton,Fitness,682,Pre-ChatGPT restructuring,False
+2022-06-01,Stripe,Fintech,718,Pre-ChatGPT restructuring,False
+2022-07-01,Meta,Technology,2639,Post-rate-hike cuts,False
+2022-07-01,Salesforce,Technology,3529,Post-rate-hike cuts,False
+2022-07-01,Vice Media,Media,2049,Post-rate-hike cuts,False
+2022-07-01,Robinhood,Fintech,7098,Post-rate-hike cuts,False
+2022-08-01,Stripe,Fintech,6640,Post-rate-hike cuts,False
+2022-08-01,Twitter/X,Technology,3145,Post-rate-hike cuts,False
+2022-09-01,Netflix,Technology,5105,Post-rate-hike cuts,False
+2022-09-01,Robinhood,Fintech,5802,Post-rate-hike cuts,False
+2022-10-01,Microsoft,Technology,6193,Post-rate-hike cuts,False
+2022-10-01,Amazon,Technology,7048,Post-rate-hike cuts,False
+2022-10-01,BuzzFeed,Media,2793,Post-rate-hike cuts,False
+2022-11-01,Microsoft,Technology,3208,Post-rate-hike cuts,False
+2022-11-01,Chegg,EdTech,7293,Post-rate-hike cuts,False
+2022-11-01,Chegg,EdTech,6507,Post-rate-hike cuts,False
+2022-12-01,Duolingo,EdTech,15828,Post-ChatGPT AI panic + macro,True
+2022-12-01,Stripe,Fintech,17052,Post-ChatGPT AI panic + macro,True
+2022-12-01,Google,Technology,3385,Post-ChatGPT AI panic + macro,True
+2022-12-01,CNN Digital,Media,15308,Post-ChatGPT AI panic + macro,True
+2023-01-01,Zillow,PropTech,1671,Post-ChatGPT AI panic + macro,True
+2023-01-01,Microsoft,Technology,1163,Post-ChatGPT AI panic + macro,True
+2023-02-01,BuzzFeed,Media,12234,Post-ChatGPT AI panic + macro,True
+2023-02-01,Amazon,Technology,5795,Post-ChatGPT AI panic + macro,True
+2023-03-01,Zillow,PropTech,5798,Post-ChatGPT AI panic + macro,True
+2023-03-01,Coinbase,Fintech,19739,Post-ChatGPT AI panic + macro,True
+2023-03-01,Duolingo,EdTech,11749,Post-ChatGPT AI panic + macro,True
+2023-03-01,Chegg,EdTech,6827,Post-ChatGPT AI panic + macro,True
+2023-04-01,Peloton,Fitness,5119,Continued AI automation push,True
+2023-04-01,Netflix,Technology,4235,Continued AI automation push,True
+2023-04-01,Amazon,Technology,993,Continued AI automation push,True
+2023-05-01,Google,Technology,4204,Continued AI automation push,True
+2023-05-01,Spotify,Technology,1859,Continued AI automation push,True
+2023-05-01,Coinbase,Fintech,3893,Continued AI automation push,True
+2023-05-01,Amazon,Technology,3001,Continued AI automation push,True
+2023-05-01,Spotify,Technology,2844,Continued AI automation push,True
+2023-06-01,Microsoft,Technology,4600,Continued AI automation push,True
+2023-06-01,BuzzFeed,Media,416,Continued AI automation push,True
+2023-07-01,Stripe,Fintech,792,Continued AI automation push,True
+2023-07-01,CNN Digital,Media,824,Continued AI automation push,True
+2023-07-01,Chegg,EdTech,971,Continued AI automation push,True
+2023-07-01,Salesforce,Technology,4031,Continued AI automation push,True
+2023-07-01,Chegg,EdTech,1520,Continued AI automation push,True
+2023-08-01,Chegg,EdTech,641,Continued AI automation push,True
+2023-08-01,Netflix,Technology,4297,Continued AI automation push,True
+2023-08-01,Stripe,Fintech,4495,Continued AI automation push,True
+2023-09-01,Amazon,Technology,2679,Continued AI automation push,True
+2023-09-01,Duolingo,EdTech,1188,Continued AI automation push,True
+2023-09-01,Salesforce,Technology,1114,Continued AI automation push,True
+2023-09-01,Zillow,PropTech,5254,Continued AI automation push,True
+2023-09-01,Spotify,Technology,3249,Continued AI automation push,True
+2023-10-01,Salesforce,Technology,7469,AI replacement wave,True
+2023-10-01,CNN Digital,Media,2847,AI replacement wave,True
+2023-10-01,BuzzFeed,Media,7688,AI replacement wave,True
+2023-10-01,Stripe,Fintech,678,AI replacement wave,True
+2023-10-01,Zillow,PropTech,8680,AI replacement wave,True
+2023-11-01,Spotify,Technology,4526,AI replacement wave,True
+2023-11-01,Robinhood,Fintech,9647,AI replacement wave,True
+2023-11-01,Google,Technology,7940,AI replacement wave,True
+2023-11-01,Spotify,Technology,7683,AI replacement wave,True
+2023-11-01,Google,Technology,6830,AI replacement wave,True
+2023-12-01,Robinhood,Fintech,9823,AI replacement wave,True
+2023-12-01,BuzzFeed,Media,5540,AI replacement wave,True
+2024-01-01,Stripe,Fintech,4056,AI replacement wave,True
+2024-01-01,Amazon,Technology,8388,AI replacement wave,True
+2024-01-01,Netflix,Technology,9199,AI replacement wave,True
+2024-01-01,Peloton,Fitness,8250,AI replacement wave,True
+2024-01-01,Robinhood,Fintech,3311,AI replacement wave,True
+2024-02-01,Netflix,Technology,2268,AI replacement wave,True
+2024-02-01,Wayfair,E-commerce,747,AI replacement wave,True
+2024-03-01,BuzzFeed,Media,10742,AI replacement wave,True
+2024-03-01,CNN Digital,Media,965,AI replacement wave,True
+2024-04-01,Twitter/X,Technology,10466,AI replacement wave,True
+2024-04-01,Stripe,Fintech,5131,AI replacement wave,True
+2024-04-01,Twitter/X,Technology,5930,AI replacement wave,True
+2024-04-01,Spotify,Technology,6110,AI replacement wave,True
+2024-04-01,Zillow,PropTech,11338,AI replacement wave,True
+2024-05-01,Zillow,PropTech,9354,AI replacement wave,True
+2024-05-01,Stripe,Fintech,11281,AI replacement wave,True
+2024-05-01,Peloton,Fitness,9564,AI replacement wave,True
+2024-05-01,Vice Media,Media,7093,AI replacement wave,True
+2024-05-01,Peloton,Fitness,10829,AI replacement wave,True
+2024-06-01,BuzzFeed,Media,11359,AI replacement wave,True
+2024-06-01,Chegg,EdTech,6039,AI replacement wave,True
+2024-06-01,Spotify,Technology,10365,AI replacement wave,True
+2024-06-01,Twitter/X,Technology,7111,AI replacement wave,True
+2024-06-01,Shopify,E-commerce,8104,AI replacement wave,True
+2024-07-01,Wayfair,E-commerce,4019,Stabilization / AI hiring surge,True
+2024-07-01,Amazon,Technology,4139,Stabilization / AI hiring surge,True
+2024-07-01,Google,Technology,659,Stabilization / AI hiring surge,True
+2024-07-01,Microsoft,Technology,2676,Stabilization / AI hiring surge,True
+2024-08-01,Twitter/X,Technology,3293,Stabilization / AI hiring surge,True
+2024-08-01,Salesforce,Technology,1262,Stabilization / AI hiring surge,True
+2024-08-01,Vice Media,Media,3932,Stabilization / AI hiring surge,True
+2024-09-01,Duolingo,EdTech,1913,Stabilization / AI hiring surge,True
+2024-09-01,Amazon,Technology,1940,Stabilization / AI hiring surge,True
+2024-09-01,BuzzFeed,Media,2516,Stabilization / AI hiring surge,True
+2024-09-01,BuzzFeed,Media,4612,Stabilization / AI hiring surge,True
+2024-09-01,Duolingo,EdTech,677,Stabilization / AI hiring surge,True
+2024-10-01,CNN Digital,Media,4585,Stabilization / AI hiring surge,True
+2024-10-01,Shopify,E-commerce,669,Stabilization / AI hiring surge,True
+2024-10-01,Stripe,Fintech,2496,Stabilization / AI hiring surge,True
+2024-10-01,Zillow,PropTech,4047,Stabilization / AI hiring surge,True
+2024-11-01,Meta,Technology,1069,Stabilization / AI hiring surge,True
+2024-11-01,Microsoft,Technology,2721,Stabilization / AI hiring surge,True
+2024-11-01,Zillow,PropTech,1080,Stabilization / AI hiring surge,True
+2024-11-01,Stripe,Fintech,2016,Stabilization / AI hiring surge,True
+2024-11-01,Robinhood,Fintech,4283,Stabilization / AI hiring surge,True
+2024-12-01,Microsoft,Technology,3659,Stabilization / AI hiring surge,True
+2024-12-01,Coinbase,Fintech,822,Stabilization / AI hiring surge,True
+2024-12-01,Vice Media,Media,821,Stabilization / AI hiring surge,True
+2024-12-01,Salesforce,Technology,2620,Stabilization / AI hiring surge,True
+2024-12-01,CNN Digital,Media,1235,Stabilization / AI hiring surge,True
